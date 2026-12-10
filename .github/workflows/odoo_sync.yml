@@ -38,6 +38,15 @@ jobs:
         with:
           node-version: "20"
 
+      - name: node_modules keshini tiklash
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: npm-exceljs-xlsx-v1
+
+      - name: Kutubxonalarni o'rnatish
+        run: npm install exceljs xlsx --no-save
+
       - name: Invan token faylini tayyorlash
         env:
           INVAN_API_TOKEN: ${{ secrets.INVAN_API_TOKEN }}
