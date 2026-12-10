@@ -1,0 +1,2642 @@
+{
+ "40144016": {
+  "id": 130897,
+  "name": "Candies Werther's 50 g",
+  "uom_id": 1
+ },
+ "46204820": {
+  "id": 151513,
+  "name": "Nescafe Gold coffee 2g",
+  "uom_id": 1
+ },
+ "46204837": {
+  "id": 150671,
+  "name": "Coffee Nescafe Gold 47.5g",
+  "uom_id": 1
+ },
+ "46214348": {
+  "id": 98502,
+  "name": "Seasoning Maggi Golden chicken bouillon 9g",
+  "uom_id": 1
+ },
+ "46214355": {
+  "id": 98522,
+  "name": "Bouillon cube Maggi beef 9g",
+  "uom_id": 1
+ },
+ "46226686": {
+  "id": 126823,
+  "name": "Ground coffee Nescafe Classic 47.5 g",
+  "uom_id": 1
+ },
+ "46226938": {
+  "id": 146254,
+  "name": "Coffee Nescafe Caramel 3in1 instant 14.5g",
+  "uom_id": 1
+ },
+ "46258229": {
+  "id": 96750,
+  "name": "Nestle hot chocolate 18.5g",
+  "uom_id": 1
+ },
+ "46287038": {
+  "id": 111745,
+  "name": "Broth Doshirak Chicken 10g",
+  "uom_id": 1
+ },
+ "46287045": {
+  "id": 130217,
+  "name": "Broth Doshirak beef 10g",
+  "uom_id": 1
+ },
+ "46287090": {
+  "id": 128731,
+  "name": "Bouillon cubes Doshirak Beef broth 10g",
+  "uom_id": 1
+ },
+ "80042556": {
+  "id": 115675,
+  "name": "Peeled chopped tomatoes Mutti 400 g",
+  "uom_id": 1
+ },
+ "4780102282905": {
+  "id": 130692,
+  "name": "Toilet paper Elma Panda Asian Pack Comfort 8pcs",
+  "uom_id": 1
+ },
+ "4780102283247,4780102283575": {
+  "id": 130736,
+  "name": "Toilet paper Elma Soft Touch 8pcs",
+  "uom_id": 1
+ },
+ "4780102283421": {
+  "id": 144893,
+  "name": "Elma Tropic Aroma toilet paper 8pcs 3-ply",
+  "uom_id": 1
+ },
+ "4780102283230": {
+  "id": 130749,
+  "name": "Toilet paper Elma Aroma 8pcs 3ply",
+  "uom_id": 1
+ },
+ "4780102283674": {
+  "id": 129082,
+  "name": "Toilet paper Elma Flowers Aroma 16pcs 3-ply",
+  "uom_id": 1
+ },
+ "4780102283797": {
+  "id": 98241,
+  "name": "Toilet Paper Elma Family Pack 32pcs",
+  "uom_id": 1
+ },
+ "4780102282844": {
+  "id": 151857,
+  "name": "Elma napkin 280x280mm 100pcs",
+  "uom_id": 1
+ },
+ "4780102283629": {
+  "id": 128928,
+  "name": "Paper Handkerchiefs Elma 10pcs (218)",
+  "uom_id": 1
+ },
+ "4780058880309,4780018300304": {
+  "id": 151690,
+  "name": "Elma dispenser napkins 200pcs",
+  "uom_id": 1
+ },
+ "4780058880590": {
+  "id": 145891,
+  "name": "Paper napkins Elma HoReCa V 11cm 150pcs",
+  "uom_id": 1
+ },
+ "4780102283612": {
+  "id": 128929,
+  "name": "Paper Napkins Elma 40pcs (316)",
+  "uom_id": 1
+ },
+ "4780018300106": {
+  "id": 152300,
+  "name": "Paper Towels Elma Big Size 3-ply 1pc",
+  "uom_id": 1
+ },
+ "4780058880149,4780102281441,4780102283513": {
+  "id": 130698,
+  "name": "Paper towels Elma 2pcs 3-ply",
+  "uom_id": 1
+ },
+ "4780058880415,4780016990224,4780041350161,4780102280154": {
+  "id": 150173,
+  "name": "Wet wipes Elma 15pcs a/e",
+  "uom_id": 1
+ },
+ "4780102283117": {
+  "id": 144712,
+  "name": "Wet Wipes Elma Convenience and Freshness 20pcs",
+  "uom_id": 1
+ },
+ "4780058880484": {
+  "id": 150935,
+  "name": "Wet wipes Elma small 72pcs",
+  "uom_id": 1
+ },
+ "4780102283216": {
+  "id": 112580,
+  "name": "Wet Wipes Elma Antibacterial 100pcs",
+  "uom_id": 1
+ },
+ "4780058880477": {
+  "id": 152133,
+  "name": "Wet wipes Elma BabyLux 72pcs",
+  "uom_id": 1
+ },
+ "4780058880507": {
+  "id": 144085,
+  "name": "Wet Wipes Elma 100pcs",
+  "uom_id": 1
+ },
+ "4780102283322": {
+  "id": 112520,
+  "name": "Paper napkins Elma Avocado Orange 20pcs",
+  "uom_id": 1
+ },
+ "4780102283179": {
+  "id": 149962,
+  "name": "Wet Wipes Elma 100 pcs",
+  "uom_id": 1
+ },
+ "4780102283186": {
+  "id": 146101,
+  "name": "Wet wipes Elma King Baby",
+  "uom_id": 1
+ },
+ "4780058880460": {
+  "id": 115350,
+  "name": "Wet Wipes Elma Baby Lux 120pcs",
+  "uom_id": 1
+ },
+ "4780102283414": {
+  "id": 130950,
+  "name": "Wet wipes Elma Vinegar 60 pcs",
+  "uom_id": 1
+ },
+ "4780102283636": {
+  "id": 115393,
+  "name": "Wet Wipes Elma Baby Lux 100pcs",
+  "uom_id": 1
+ },
+ "4780102283483": {
+  "id": 127311,
+  "name": "Wet Wipes Elma Antibacterial Big Pack 100pcs",
+  "uom_id": 1
+ },
+ "4780018300144": {
+  "id": 113968,
+  "name": "Floor cloth Elma",
+  "uom_id": 1
+ },
+ "4780102283032": {
+  "id": 152843,
+  "name": "Mesh floor cloth Elma from non-woven material",
+  "uom_id": 1
+ },
+ "4780102282875": {
+  "id": 114099,
+  "name": "Cloth Elma microfiber 1 pcs",
+  "uom_id": 1
+ },
+ "4780102282882": {
+  "id": 114100,
+  "name": "Microfiber cloth Elma 1 pcs 60x40",
+  "uom_id": 1
+ },
+ "4690388119133": {
+  "id": 114513,
+  "name": "Chips Lay's green onion 70g",
+  "uom_id": 1
+ },
+ "4690388111403": {
+  "id": 150904,
+  "name": "Potato chips Lay's salted 140g",
+  "uom_id": 1
+ },
+ "4690388111441": {
+  "id": 144012,
+  "name": "Chips Lay's Sour Cream and Onion 140g",
+  "uom_id": 1
+ },
+ "4690388120955": {
+  "id": 150016,
+  "name": "Chips Lay's Sour Cream and Onion 70g",
+  "uom_id": 1
+ },
+ "4690388106645": {
+  "id": 145005,
+  "name": "Chips Lay's Crab 225g",
+  "uom_id": 1
+ },
+ "4690388121020": {
+  "id": 153339,
+  "name": "Chips Lay's Lobster 70g",
+  "uom_id": 1
+ },
+ "4690388120931": {
+  "id": 112270,
+  "name": "Chips Lay's Cheese 70g",
+  "uom_id": 1
+ },
+ "4690388119157": {
+  "id": 111744,
+  "name": "Chips Lay's Sour Cream & Herbs 70g",
+  "uom_id": 1
+ },
+ "4690388111250": {
+  "id": 111796,
+  "name": "Chips Lay's Sour Cream & Herbs 140g",
+  "uom_id": 1
+ },
+ "4690388050474": {
+  "id": 146022,
+  "name": "Chips Lay's Sour Cream and Onion 225g",
+  "uom_id": 1
+ },
+ "4690388050535": {
+  "id": 152562,
+  "name": "Chips Lay's Sour cream and herbs 225g",
+  "uom_id": 1
+ },
+ "4690388119096": {
+  "id": 144117,
+  "name": "Lay's crab flavor chips 70g",
+  "uom_id": 1
+ },
+ "4690388095864": {
+  "id": 99694,
+  "name": "Lay's Chips Salmon in Butter 140g",
+  "uom_id": 1
+ },
+ "4690388122379": {
+  "id": 99695,
+  "name": "Lay's Chips Cheese 225g",
+  "uom_id": 1
+ },
+ "4640018994081": {
+  "id": 152292,
+  "name": "Harpic Power Plus Disinfecting toilet cleaner Lemon fresh 450ml",
+  "uom_id": 1
+ },
+ "4640018994067": {
+  "id": 145798,
+  "name": "Harpic Power Plus Disinfecting toilet cleaner Forest fresh 700ml",
+  "uom_id": 1
+ },
+ "8594002682736,8690570532067": {
+  "id": 141738,
+  "name": "Dishwasher salt Finish 1500g",
+  "uom_id": 1
+ },
+ "4640018997662": {
+  "id": 114941,
+  "name": "Dishwasher capsules Finish Quantum 72 tablets",
+  "uom_id": 1
+ },
+ "4640018991936": {
+  "id": 152640,
+  "name": "Stain remover Vanish chlorine-free 500g",
+  "uom_id": 1
+ },
+ "5903267109323": {
+  "id": 150355,
+  "name": "Liquid fabric stain remover Vanish Oxi Action 450ml",
+  "uom_id": 1
+ },
+ "5900627027136": {
+  "id": 145680,
+  "name": "Vanish liquid stain remover 1l",
+  "uom_id": 1
+ },
+ "8682539004081": {
+  "id": 151414,
+  "name": "Air Freshener Air Wick Linen Cool and Lilac Freshness 19ml",
+  "uom_id": 1
+ },
+ "8682539004012": {
+  "id": 142619,
+  "name": "Air Wick Paradise Flowers Air Freshener 19ml",
+  "uom_id": 1
+ },
+ "8682539004029": {
+  "id": 150051,
+  "name": "Air Freshener Air Wick Lavender Fields 19ml",
+  "uom_id": 1
+ },
+ "8690570551730": {
+  "id": 142030,
+  "name": "Air Freshener Air Wick Lavender 300ml",
+  "uom_id": 1
+ },
+ "8690570551754": {
+  "id": 101193,
+  "name": "Air freshener Air Wick cherry 300ml",
+  "uom_id": 1
+ },
+ "8690570530353": {
+  "id": 97612,
+  "name": "Calgon powder 500g soft pack",
+  "uom_id": 1
+ },
+ "8690570522556,5900627024210": {
+  "id": 150439,
+  "name": "Kitchen cleaning spray Cillit Bang Tigger Anti-Grease Shine 750ml",
+  "uom_id": 1
+ },
+ "8690570522297": {
+  "id": 143281,
+  "name": "Cleaning agent Cillit Bang Shine 750ml",
+  "uom_id": 1
+ },
+ "8682539003084": {
+  "id": 142312,
+  "name": "Cleaning agent Cillit Bang Trigger Anti-limescale Shine 1000ml",
+  "uom_id": 1
+ },
+ "4640018997280": {
+  "id": 112374,
+  "name": "Gel Cillit Bang For floors and glass",
+  "uom_id": 1
+ },
+ "4607016247441": {
+  "id": 145672,
+  "name": "Moya oat porridge 200g 5x40g assortment",
+  "uom_id": 1
+ },
+ "4607016248448": {
+  "id": 145595,
+  "name": "Oatmeal porridge Uvelka 5x40g banana strawberry",
+  "uom_id": 1
+ },
+ "4607016245805": {
+  "id": 143468,
+  "name": "Oatmeal porridge Uvelka Forest Berries 200g",
+  "uom_id": 1
+ },
+ "4610082860506": {
+  "id": 142992,
+  "name": "Oat flakes Uvelka Hercules Bogatyrskiy 15min. 500g",
+  "uom_id": 1
+ },
+ "4607016247359": {
+  "id": 144842,
+  "name": "Moya oatmeal porridge 200g 5x40g blueberry",
+  "uom_id": 1
+ },
+ "4607016247397": {
+  "id": 112663,
+  "name": "Porridge Moya Ovsyanushka Strawberry 200g 5x40g",
+  "uom_id": 1
+ },
+ "4607016245171": {
+  "id": 144467,
+  "name": "Oat porridge Uvelka assortment 200g",
+  "uom_id": 1
+ },
+ "4607016240930": {
+  "id": 143743,
+  "name": "Uvelka Polished Millet Groats 800g",
+  "uom_id": 1
+ },
+ "4607016243160": {
+  "id": 151306,
+  "name": "Uvelka corn porridge Peach 200g",
+  "uom_id": 1
+ },
+ "4607016247977": {
+  "id": 152835,
+  "name": "Uvelka wheat groats Bulgur 0.450g",
+  "uom_id": 1
+ },
+ "4607016245591": {
+  "id": 151278,
+  "name": "Uvelka rice flakes 400g",
+  "uom_id": 1
+ },
+ "4607016243221": {
+  "id": 150708,
+  "name": "Corn Porridge Uvelka Apple 200g",
+  "uom_id": 1
+ },
+ "4607016245973": {
+  "id": 144212,
+  "name": "Oat flakes Uvelka thin fast-cooking 400g",
+  "uom_id": 1
+ },
+ "4610082860513": {
+  "id": 142990,
+  "name": "Oat flakes Uvelka Hercules Bogatyrskiy 20min. 500g",
+  "uom_id": 1
+ },
+ "4607016245355": {
+  "id": 150736,
+  "name": "Oat flakes Uvelka Traditional 400g",
+  "uom_id": 1
+ },
+ "4607016245430": {
+  "id": 153207,
+  "name": "Uvelka flakes 6 grains 350g",
+  "uom_id": 1
+ },
+ "4607016243047": {
+  "id": 145881,
+  "name": "Corn porridge Uvelka Strawberry 200g",
+  "uom_id": 1
+ },
+ "4607016245966": {
+  "id": 114107,
+  "name": "Oat groats Uvelka for consumption 400g",
+  "uom_id": 1
+ },
+ "4607016240398": {
+  "id": 143741,
+  "name": "Uvelka Semolina Groats pouch 700g",
+  "uom_id": 1
+ },
+ "4607971455592": {
+  "id": 113325,
+  "name": "Dishwasher Capsules Synergetic Ultra Power 1100g",
+  "uom_id": 1
+ },
+ "4607971454977": {
+  "id": 113439,
+  "name": "Natural shampoo Synergetic Intensive Moisture and Shine 400ml",
+  "uom_id": 1
+ },
+ "4607971455011": {
+  "id": 113441,
+  "name": "Natural shampoo Synergetic Men Energy and Strength 2in1 400ml",
+  "uom_id": 1
+ },
+ "6291003039270,6291003139270": {
+  "id": 99906,
+  "name": "Soap Royal Lather Premium Gold 150g",
+  "uom_id": 1
+ },
+ "4640240044486": {
+  "id": 113297,
+  "name": "Fabric softener Synergetic Emotions Tobacco-Vanilla 1.8l",
+  "uom_id": 1
+ },
+ "4607971455936": {
+  "id": 97846,
+  "name": "Synergetic Intimate Hygiene Gel Natural 250ml",
+  "uom_id": 1
+ },
+ "4607971455981": {
+  "id": 113447,
+  "name": "Liquid soap Synergetic for kids natural hypoallergenic 250ml",
+  "uom_id": 1
+ },
+ "4623722258274": {
+  "id": 113311,
+  "name": "Dishwashing Gel Synergetic 500ml",
+  "uom_id": 1
+ },
+ "4623721966637": {
+  "id": 97703,
+  "name": "Laundry detergent gel Synergetic for baby clothes 1l",
+  "uom_id": 1
+ },
+ "4607971455974": {
+  "id": 113450,
+  "name": "Gel shampoo Synergetic for kids natural hypoallergenic tear-free 250ml",
+  "uom_id": 1
+ },
+ "4623721671456": {
+  "id": 113317,
+  "name": "Dishwashing Gel Synergetic Apple 1l",
+  "uom_id": 1
+ },
+ "4607971450412": {
+  "id": 113312,
+  "name": "Dishwashing Gel Synergetic Green Tea 1l",
+  "uom_id": 1
+ },
+ "4623721671470": {
+  "id": 113322,
+  "name": "Dishwashing Gel Synergetic Aloe Vera 1l",
+  "uom_id": 1
+ },
+ "4640240041454": {
+  "id": 113273,
+  "name": "Glass and window cleaner Synergetic Blooming Lemon 500ml",
+  "uom_id": 1
+ },
+ "4613720438914,4623720497750": {
+  "id": 111522,
+  "name": "Cleaning agent Synergetic for bathroom chlorine-free 500ml",
+  "uom_id": 1
+ },
+ "4607971451754": {
+  "id": 113281,
+  "name": "Universal cleaning agent Synergetic 500ml",
+  "uom_id": 1
+ },
+ "4607971453154": {
+  "id": 113282,
+  "name": "Kitchen cleaner Synergetic Mandarin and Lemongrass 500ml",
+  "uom_id": 1
+ },
+ "4630006820492": {
+  "id": 150452,
+  "name": "Black tea Azercay Buket soft pack 100g",
+  "uom_id": 1
+ },
+ "4630006820379": {
+  "id": 151890,
+  "name": "Black tea Azercay 50g",
+  "uom_id": 1
+ },
+ "4760068003325,4760018505053": {
+  "id": 130407,
+  "name": "Raspberry jam Bizim Tarla glass jar 400g",
+  "uom_id": 1
+ },
+ "4630006821031": {
+  "id": 145513,
+  "name": "Black tea Azercay loose leaf with bergamot 400 g",
+  "uom_id": 1
+ },
+ "4610092761626,4760062105469": {
+  "id": 146196,
+  "name": "Azer tea 100g black Pekoe",
+  "uom_id": 1
+ },
+ "4630006825152,4760062105070": {
+  "id": 97378,
+  "name": "Azer green tea 200g buket soft pack",
+  "uom_id": 1
+ },
+ "4610092760025": {
+  "id": 146145,
+  "name": "Black tea Azercay Ginger and Lemon 1.8g x 25pcs",
+  "uom_id": 1
+ },
+ "4630006820355": {
+  "id": 151252,
+  "name": "Black tea Azercay with Bergamot 50g",
+  "uom_id": 1
+ },
+ "4760093400571": {
+  "id": 143953,
+  "name": "Refined sugar Azer Seker soft pack 600g",
+  "uom_id": 1
+ },
+ "4610092761510": {
+  "id": 114900,
+  "name": "Black Tea Azerchay Forest Berries 45g",
+  "uom_id": 1
+ },
+ "4610092760483": {
+  "id": 145748,
+  "name": "Black tea Azercay with cloves Yakubovich 100g",
+  "uom_id": 1
+ },
+ "4660085513947": {
+  "id": 150704,
+  "name": "Whiskas with beef and lamb 75g",
+  "uom_id": 1
+ },
+ "4601674086282": {
+  "id": 145901,
+  "name": "Heinz sweet and sour sauce soft pack 200g",
+  "uom_id": 1
+ },
+ "8002459900605": {
+  "id": 112227,
+  "name": "Pasta DiMartino Spaghetti 500g",
+  "uom_id": 1
+ },
+ "8002459901176": {
+  "id": 112224,
+  "name": "Pasta DiMartino Rigatoni 500g",
+  "uom_id": 1
+ },
+ "4607065375119": {
+  "id": 151953,
+  "name": "Cat food Whiskas pockets with chicken and turkey pate 350g",
+  "uom_id": 1
+ },
+ "4600819001449": {
+  "id": 111673,
+  "name": "Muesli Yasno solnyshko fruit and berry baked 300 g",
+  "uom_id": 1
+ },
+ "4600819002354": {
+  "id": 152701,
+  "name": "Porridge Yasnoye Solnyshko mango-pineapple 250g",
+  "uom_id": 1
+ },
+ "4600819002347": {
+  "id": 113977,
+  "name": "Granola Yasno Solnyshko Strawberry-Peach-Almond 250g",
+  "uom_id": 1
+ },
+ "8002459900612": {
+  "id": 112226,
+  "name": "Pasta DiMartino Linguine 500g",
+  "uom_id": 1
+ },
+ "4600819115474": {
+  "id": 128001,
+  "name": "Corn flour Kudesnitsa 500g",
+  "uom_id": 1
+ },
+ "4607065375188": {
+  "id": 129342,
+  "name": "Cat food Whiskas Chicken and turkey 800g",
+  "uom_id": 1
+ },
+ "8002459900704": {
+  "id": 112225,
+  "name": "Pasta DiMartino Fusillata 500g",
+  "uom_id": 1
+ },
+ "4607072715793": {
+  "id": 146358,
+  "name": "Quinoa Agro-Alliance Extra 450g",
+  "uom_id": 1
+ },
+ "8003410249306": {
+  "id": 142903,
+  "name": "Coffee Segafredo Zanetti Classico Capsules 10pcs",
+  "uom_id": 1
+ },
+ "8003410249337": {
+  "id": 142904,
+  "name": "Coffee Segafredo Zanetti Capsules Arabica 100% 10caps",
+  "uom_id": 1
+ },
+ "8003410249351": {
+  "id": 151699,
+  "name": "Segafredo Zanetti Brasile Nespresso coffee 10pcs",
+  "uom_id": 1
+ },
+ "8003410249313": {
+  "id": 145438,
+  "name": "Coffee Segafredo Zanetti Intenso Nespresso 10 capsules",
+  "uom_id": 1
+ },
+ "4780137640275,4870209746889": {
+  "id": 100471,
+  "name": "Croutons Flint Tomato spicy 100g",
+  "uom_id": 1
+ },
+ "4870209744717,4780137640244": {
+  "id": 113456,
+  "name": "Croutons Flint Adjika and meat flavor 100g",
+  "uom_id": 1
+ },
+ "4780137640091,4870209744625": {
+  "id": 150053,
+  "name": "Croutons Flint sour cream flavor 100g",
+  "uom_id": 1
+ },
+ "4700000200276": {
+  "id": 98539,
+  "name": "Beshbarmak noodles Besh Barmak 120g",
+  "uom_id": 1
+ },
+ "4780137640121,4870209744502,4870254130701": {
+  "id": 151127,
+  "name": "Flint cheese flavored croutons 100g",
+  "uom_id": 1
+ },
+ "4870209744533,4870254130633": {
+  "id": 99122,
+  "name": "Croutons Flint Salted 100g",
+  "uom_id": 1
+ },
+ "4870209744380,4870254130480": {
+  "id": 98533,
+  "name": "Flint Croutons tomato toast 180g",
+  "uom_id": 1
+ },
+ "4780137640213": {
+  "id": 152869,
+  "name": "Croutons Flint with Neapolitano salami flavor 100g",
+  "uom_id": 1
+ },
+ "4870235680379": {
+  "id": 98116,
+  "name": "Salted potato sticks Hroom 70g",
+  "uom_id": 1
+ },
+ "4870209744267,4870254130565": {
+  "id": 113455,
+  "name": "Croutons Flint Crab flavor 190g",
+  "uom_id": 1
+ },
+ "4780137640152,4870209744564": {
+  "id": 145890,
+  "name": "Croutons Flint barbecue flavor 100g",
+  "uom_id": 1
+ },
+ "4870235681079": {
+  "id": 96824,
+  "name": "Chips Grizzly Sweet Chili 55g",
+  "uom_id": 1
+ },
+ "4870235681574": {
+  "id": 142523,
+  "name": "Chips Grizzly Sour cream and Onion 55g",
+  "uom_id": 1
+ },
+ "4700000200207": {
+  "id": 130996,
+  "name": "Noodles Alkoni Spicy XXL 120g",
+  "uom_id": 1
+ },
+ "4870209746803,4870254130374": {
+  "id": 113451,
+  "name": "Croutons Flint Dried horse meat 180g",
+  "uom_id": 1
+ },
+ "4870235680430,4870254132569": {
+  "id": 129186,
+  "name": "Chips Grizzly Crab 100g",
+  "uom_id": 1
+ },
+ "4870235680454,4870254132705": {
+  "id": 129184,
+  "name": "Chips Grizzly Sour Cream and Onion 100g",
+  "uom_id": 1
+ },
+ "4870254130541": {
+  "id": 150729,
+  "name": "Croutons Flint crab flavor 60g",
+  "uom_id": 1
+ },
+ "4870235681567": {
+  "id": 142521,
+  "name": "Chips Grizzly Barbecue 55g",
+  "uom_id": 1
+ },
+ "4700000200467": {
+  "id": 98516,
+  "name": "Noodles Ra-myeon with beef 90g",
+  "uom_id": 1
+ },
+ "4870235681536": {
+  "id": 142798,
+  "name": "Chips Grizzly Crab 55 g",
+  "uom_id": 1
+ },
+ "4870235680393,4870254132576": {
+  "id": 129185,
+  "name": "Chips Grizzly Paprika 100g",
+  "uom_id": 1
+ },
+ "4700000200184": {
+  "id": 152750,
+  "name": "Noodles Alkoni with stewed beef flavor 120g",
+  "uom_id": 1
+ },
+ "4700000200245": {
+  "id": 98511,
+  "name": "Noodles Alkoni stewed mutton 110g",
+  "uom_id": 1
+ },
+ "4870254132583,4870235680478": {
+  "id": 130464,
+  "name": "Chips Grizzly Shashlik 100g",
+  "uom_id": 1
+ },
+ "4700000200252": {
+  "id": 98535,
+  "name": "Noodles Ra-myon Alkoni 120g",
+  "uom_id": 1
+ },
+ "4870254131807": {
+  "id": 112006,
+  "name": "Croutons Flint Pilaf flavor 100g",
+  "uom_id": 1
+ },
+ "4870254130602,4870209745264": {
+  "id": 100445,
+  "name": "Croutons Flint Red Caviar 190g",
+  "uom_id": 1
+ },
+ "4700000200443": {
+  "id": 145282,
+  "name": "Alkoni Ramen with Kimchi Flavor Spicy 90g",
+  "uom_id": 1
+ },
+ "4870209744373,4870254130442": {
+  "id": 98537,
+  "name": "Flint Croutons toast 180g",
+  "uom_id": 1
+ },
+ "4870209745424,4780137640237": {
+  "id": 98476,
+  "name": "Flint croutons 60g",
+  "uom_id": 1
+ },
+ "4870209744779,4780137640183": {
+  "id": 146058,
+  "name": "Croutons Flint dried horse meat 100g",
+  "uom_id": 1
+ },
+ "4870209744809,4780137640305": {
+  "id": 150648,
+  "name": "Toasts Flint with garlic 100g",
+  "uom_id": 1
+ },
+ "4870254132675,4870235680843": {
+  "id": 155349,
+  "name": "Chips Grizzly Mustard Sauce Sausage Flavor 100g",
+  "uom_id": 1
+ },
+ "8076809572996": {
+  "id": 150544,
+  "name": "Sauce Barilla Tomato with Garlic 400g",
+  "uom_id": 1
+ },
+ "8076809545396": {
+  "id": 130518,
+  "name": "Sauce Barilla Rucola Pesto basil and arugula 190g",
+  "uom_id": 1
+ },
+ "8076809513654,8076809513678": {
+  "id": 114371,
+  "name": "Sauce Barilla Bolognese 400g",
+  "uom_id": 1
+ },
+ "8076809574969": {
+  "id": 143829,
+  "name": "Cookies Barilla Bianco Baiocchi Roll 168g",
+  "uom_id": 1
+ },
+ "8076809513715": {
+  "id": 150727,
+  "name": "Sauce Barilla Olive glass jar 400g",
+  "uom_id": 1
+ },
+ "8076809576086": {
+  "id": 129433,
+  "name": "Pasta Barilla Pipe Rigate 450g",
+  "uom_id": 1
+ },
+ "8076809523547": {
+  "id": 143286,
+  "name": "Sauce Barilla Pesto Rosso 190ml",
+  "uom_id": 1
+ },
+ "8076809580724": {
+  "id": 150013,
+  "name": "Sauce Barilla Pesto Genovese without garlic 190g",
+  "uom_id": 1
+ },
+ "8076809513388": {
+  "id": 146334,
+  "name": "Sauce Barilla Arrabbiata glass jar 400g",
+  "uom_id": 1
+ },
+ "8076809583572": {
+  "id": 98576,
+  "name": "Pasta Barilla spaghetti 450g",
+  "uom_id": 1
+ },
+ "8076809581868": {
+  "id": 114342,
+  "name": "Sauce Barilla with basil and pistachios 190 g",
+  "uom_id": 1
+ },
+ "8076809575980": {
+  "id": 150365,
+  "name": "Pasta Barilla Farfalle Italian recipe 400g",
+  "uom_id": 1
+ },
+ "8076809578264": {
+  "id": 151593,
+  "name": "Sauce Barilla Pesto Peperoncino with pepper glass jar 190ml",
+  "uom_id": 1
+ },
+ "8076809513692": {
+  "id": 144987,
+  "name": "Sauce Barilla Napoletana g/j 400g",
+  "uom_id": 1
+ },
+ "8076809513739": {
+  "id": 131298,
+  "name": "Sauce Barilla Basilico 400g",
+  "uom_id": 1
+ },
+ "8076809513753,8076809513746": {
+  "id": 127030,
+  "name": "Sauce Barilla Pesto Genovese 190g",
+  "uom_id": 1
+ },
+ "8410179002699": {
+  "id": 116179,
+  "name": "Black Olives ITLV Super Pitted 350g",
+  "uom_id": 1
+ },
+ "8076809575966": {
+  "id": 141779,
+  "name": "Pasta Barilla Cellentani n.297 450g",
+  "uom_id": 1
+ },
+ "4607013790025": {
+  "id": 100205,
+  "name": "Fructose Novasweet natural 500g",
+  "uom_id": 1
+ },
+ "8076809575942": {
+  "id": 145075,
+  "name": "Pasta Barilla No. 13 450 g",
+  "uom_id": 1
+ },
+ "8076809579025": {
+  "id": 141585,
+  "name": "Pasta Barilla 5 Spaghetti 450 g",
+  "uom_id": 1
+ },
+ "8076809576048": {
+  "id": 129211,
+  "name": "Pasta Barilla Maccheroni 44 450g",
+  "uom_id": 1
+ },
+ "8410179000046": {
+  "id": 150458,
+  "name": "Olive oil Borges with Basil glass bottle 200ml",
+  "uom_id": 1
+ },
+ "8076809576093": {
+  "id": 151596,
+  "name": "Pasta Barilla Spaghetti No5 450g",
+  "uom_id": 1
+ },
+ "4607061494586": {
+  "id": 150769,
+  "name": "Baking powder Dr.Bakers",
+  "uom_id": 1
+ },
+ "4607061494722": {
+  "id": 130739,
+  "name": "Vanilla sugar Dr.Bakers 8g",
+  "uom_id": 1
+ },
+ "8076809579049": {
+  "id": 153160,
+  "name": "Pasta Barilla 5 grains Penne Rigate 450g",
+  "uom_id": 1
+ },
+ "8076809578752": {
+  "id": 131159,
+  "name": "Pasta Barilla Risoni n.26 450g",
+  "uom_id": 1
+ },
+ "8410179002743": {
+  "id": 126495,
+  "name": "Green olives ITLV with pit 300g",
+  "uom_id": 1
+ },
+ "8076809576123": {
+  "id": 129432,
+  "name": "Pasta Barilla Stelline 450g",
+  "uom_id": 1
+ },
+ "4607061494623": {
+  "id": 143534,
+  "name": "Dr.Bakers yeast 7g",
+  "uom_id": 1
+ },
+ "4607061494661": {
+  "id": 144845,
+  "name": "Dr.Bakers instant food gelatin 30g",
+  "uom_id": 1
+ },
+ "4607061494708": {
+  "id": 130707,
+  "name": "Vanillin Dr.Bakers 2g",
+  "uom_id": 1
+ },
+ "8076809576116": {
+  "id": 131022,
+  "name": "Pasta Barilla Spaghetti 450g",
+  "uom_id": 1
+ },
+ "8410179900254": {
+  "id": 143824,
+  "name": "Borges grape seed oil glass bottle 500ml",
+  "uom_id": 1
+ },
+ "4607061494234": {
+  "id": 130581,
+  "name": "Jelly Dr.Bakers Strawberry flavor 45g",
+  "uom_id": 1
+ },
+ "8410179000084": {
+  "id": 145976,
+  "name": "Olive oil Borges with Rosemary glass bottle 200ml",
+  "uom_id": 1
+ },
+ "8410179100036": {
+  "id": 143954,
+  "name": "Olive oil Borges Extra Virgin 500ml",
+  "uom_id": 1
+ },
+ "8076809576055": {
+  "id": 153359,
+  "name": "Pasta Barilla Piccolini Mini-Farfalle 400g",
+  "uom_id": 1
+ },
+ "8410179002750": {
+  "id": 151082,
+  "name": "ITLV pitted green olives 300g",
+  "uom_id": 1
+ },
+ "8076809577298": {
+  "id": 144026,
+  "name": "Pasta Barilla Chifferi Rigati N.41 450g",
+  "uom_id": 1
+ },
+ "8691216080348": {
+  "id": 99382,
+  "name": "Gummy candy Haribo Teeth 80 g",
+  "uom_id": 1
+ },
+ "8410179003030": {
+  "id": 145019,
+  "name": "Olives ITLV Clasico pitted 280g",
+  "uom_id": 1
+ },
+ "8076809576062": {
+  "id": 151660,
+  "name": "Barilla Girandole pasta 450g",
+  "uom_id": 1
+ },
+ "4607061494692": {
+  "id": 98551,
+  "name": "Corn starch DrBAKERS 100g",
+  "uom_id": 1
+ },
+ "4607012350992": {
+  "id": 130806,
+  "name": "Sunflower seeds Martin 100g",
+  "uom_id": 1
+ },
+ "8076809583565": {
+  "id": 98617,
+  "name": "Pasta Barilla Penne Rigate Integrale 450g",
+  "uom_id": 1
+ },
+ "8076809523738": {
+  "id": 152004,
+  "name": "Pasta Barilla Collezione Lasagne 500g",
+  "uom_id": 1
+ },
+ "8076809572064": {
+  "id": 152738,
+  "name": "Pasta Barilla 450g n.9",
+  "uom_id": 1
+ },
+ "8076809575959": {
+  "id": 114498,
+  "name": "Pasta Barilla capellini No1 450g",
+  "uom_id": 1
+ },
+ "4607061494609": {
+  "id": 130768,
+  "name": "Baking powder Dr.Bakers Vanilla Aroma 16g",
+  "uom_id": 1
+ },
+ "8410179000077": {
+  "id": 150789,
+  "name": "Borges Olive Oil with Garlic glass bottle 200ml",
+  "uom_id": 1
+ },
+ "8076809576130": {
+  "id": 144666,
+  "name": "Pasta Barilla Tortiglioni 450g",
+  "uom_id": 1
+ },
+ "8076809578745": {
+  "id": 130997,
+  "name": "Pasta Barilla \"Bavettine\" No11 450g",
+  "uom_id": 1
+ },
+ "8076809576031": {
+  "id": 129431,
+  "name": "Pasta Barilla Mini Penne Rigate 450g",
+  "uom_id": 1
+ },
+ "4607061494456": {
+  "id": 142311,
+  "name": "Dr.Bakers Citric acid 50g",
+  "uom_id": 1
+ },
+ "8410179003023": {
+  "id": 115708,
+  "name": "Canned black olives ITLV Clasico with pits 280 g",
+  "uom_id": 1
+ },
+ "4607061494166": {
+  "id": 144853,
+  "name": "Dr.Bakers powdered sugar 60g",
+  "uom_id": 1
+ },
+ "8076809575973": {
+  "id": 144126,
+  "name": "Pasta Barilla Conchiglie Rigate 450g",
+  "uom_id": 1
+ },
+ "4607061494210": {
+  "id": 98500,
+  "name": "Jelly Dr.Bakers forest berries 45g",
+  "uom_id": 1
+ },
+ "4607012351999": {
+  "id": 145965,
+  "name": "Martin sunflower seeds with sea salt 200g",
+  "uom_id": 1
+ },
+ "8076809572873": {
+  "id": 141595,
+  "name": "Cookies Barilla Galletti Sugar 350g",
+  "uom_id": 1
+ },
+ "8076809579032": {
+  "id": 145856,
+  "name": "Pasta Barilla 5 Cereali Fusilli 450g",
+  "uom_id": 1
+ },
+ "4607061494739": {
+  "id": 144444,
+  "name": "Dr.Bakers XXL vanilla sugar 40g",
+  "uom_id": 1
+ },
+ "8410179100050": {
+  "id": 150770,
+  "name": "Olive oil Borges Extra Virgin 250ml",
+  "uom_id": 1
+ },
+ "8076809576109": {
+  "id": 98615,
+  "name": "Spaghetti pasta Barilla 450g",
+  "uom_id": 1
+ },
+ "4607013791930": {
+  "id": 141816,
+  "name": "Novasweet sugar substitute stevia 21g",
+  "uom_id": 1
+ },
+ "8076809575997": {
+  "id": 152410,
+  "name": "Pasta Barilla Filini Vermiselles 450g",
+  "uom_id": 1
+ },
+ "8410179099972": {
+  "id": 152283,
+  "name": "Olive oil Borges extra virgin 2l",
+  "uom_id": 1
+ },
+ "8410179002873": {
+  "id": 144590,
+  "name": "Green olives ITLV with shrimps 300g",
+  "uom_id": 1
+ },
+ "8076809572828": {
+  "id": 113594,
+  "name": "Cookies Mulino Bianco Tarallucci 350g",
+  "uom_id": 1
+ },
+ "8076809576079": {
+  "id": 152100,
+  "name": "Barilla Penne Rigate No73 pasta 450g",
+  "uom_id": 1
+ },
+ "4607061494111": {
+  "id": 143104,
+  "name": "Baking powder with saffron Dr.Bakers 12g",
+  "uom_id": 1
+ },
+ "4607061494685": {
+  "id": 113884,
+  "name": "Agar Dr.Bakers Food Grade 7g",
+  "uom_id": 1
+ },
+ "8410179002798": {
+  "id": 153454,
+  "name": "Green olives ITLV with lemon 300g",
+  "uom_id": 1
+ },
+ "4607061494227": {
+  "id": 98486,
+  "name": "Jelly Dr.Bakers Cherry-Plum 45g",
+  "uom_id": 1
+ },
+ "8076809584869": {
+  "id": 143027,
+  "name": "Barilla Penne Rigate No72 pasta 450g",
+  "uom_id": 1
+ },
+ "8410179002828": {
+  "id": 145002,
+  "name": "Green olives ITLV with salmon 300g",
+  "uom_id": 1
+ },
+ "4607012352453": {
+  "id": 155551,
+  "name": "Sunflower seeds Ot Martina striped with salt 150g",
+  "uom_id": 1
+ },
+ "4813785004356": {
+  "id": 126878,
+  "name": "Coffee beans Barista Pro Nero 1kg",
+  "uom_id": 1
+ },
+ "4813785012061": {
+  "id": 126904,
+  "name": "Coffee beans Barista Pro Gusto 800g",
+  "uom_id": 1
+ },
+ "4813785010265": {
+  "id": 126817,
+  "name": "Coffee beans Barista Pro Arabica for coffee machine 800 g",
+  "uom_id": 1
+ },
+ "4813785008101": {
+  "id": 150383,
+  "name": "Coffee beans Barista Pro Italiano 800g",
+  "uom_id": 1
+ },
+ "4813785001256": {
+  "id": 145056,
+  "name": "Coffee beans Barista Bar Pro 1 kg",
+  "uom_id": 1
+ },
+ "4813785011453": {
+  "id": 143238,
+  "name": "Barista Pro Espresso coffee beans 1000g",
+  "uom_id": 1
+ },
+ "4813785012498": {
+  "id": 115586,
+  "name": "Coffee beans Barista Desert Cup Hazelnut 1kg",
+  "uom_id": 1
+ },
+ "4005292654234": {
+  "id": 128757,
+  "name": "Dragee Impact Mints Minty Strong Mint 14g",
+  "uom_id": 1
+ },
+ "4813785010548": {
+  "id": 127402,
+  "name": "Coffee beans Barista Pro Arabica for coffee machine 230g",
+  "uom_id": 1
+ },
+ "4813785005452": {
+  "id": 144645,
+  "name": "Instant cocoa drink powder Shokomishka 250g",
+  "uom_id": 1
+ },
+ "4813785002246": {
+  "id": 97404,
+  "name": "Coffee Drink Stoletov 100g",
+  "uom_id": 1
+ },
+ "4600680025575": {
+  "id": 143234,
+  "name": "Ready-to-eat breakfast Khrutka Chocolate 460g",
+  "uom_id": 1
+ },
+ "4601339000905": {
+  "id": 131253,
+  "name": "Seasoning Maggi dry chicken soup 50g",
+  "uom_id": 1
+ },
+ "4600680029962": {
+  "id": 112460,
+  "name": "Nestle Nestogen 1 Premium 1050 g",
+  "uom_id": 1
+ },
+ "4600680036175": {
+  "id": 116016,
+  "name": "Chocolate bar Nestle Goodmix Salted peanuts 40 g",
+  "uom_id": 1
+ },
+ "4600680033334": {
+  "id": 127856,
+  "name": "Cat food Felix Beef and Lamb 75g",
+  "uom_id": 1
+ },
+ "4600680038155": {
+  "id": 100503,
+  "name": "Marmalade Bon Pari Jamble 40g",
+  "uom_id": 1
+ },
+ "4601339004842": {
+  "id": 151380,
+  "name": "Seasoning Maggi Chicken and Garlic 38g",
+  "uom_id": 1
+ },
+ "4601339004866": {
+  "id": 142895,
+  "name": "Maggi For Second Courses Juicy Chicken with Paprika 34g",
+  "uom_id": 1
+ },
+ "4600680035093": {
+  "id": 130489,
+  "name": "Milk chocolate Nestle Almond Waffle 75g",
+  "uom_id": 1
+ },
+ "4600680034607": {
+  "id": 130352,
+  "name": "Dark chocolate Nestle Dark 75g",
+  "uom_id": 1
+ },
+ "4600680037080,4600680037087": {
+  "id": 114180,
+  "name": "Ready-to-eat Breakfast Khrutka Chocolate Balls 200g",
+  "uom_id": 1
+ },
+ "4600680036427,4600680023786": {
+  "id": 100671,
+  "name": "Porridge Nestle rice apple 200g",
+  "uom_id": 1
+ },
+ "4600680026886": {
+  "id": 141956,
+  "name": "Maggi seasoning tomato garlic basil 20g",
+  "uom_id": 1
+ },
+ "4600680023526,4600680036571": {
+  "id": 99243,
+  "name": "Porridge Nestle Shagayka Milk Apple Banana Pear 190g",
+  "uom_id": 1
+ },
+ "5900020042880": {
+  "id": 141951,
+  "name": "Ready-to-eat breakfast Nesquik Choco Waves 210g",
+  "uom_id": 1
+ },
+ "8445290149282": {
+  "id": 130859,
+  "name": "Cat Food Felix Beef 75g",
+  "uom_id": 1
+ },
+ "46284044,46080011,46226921": {
+  "id": 116022,
+  "name": "Coffee Nescafe 3in1 14.5 g",
+  "uom_id": 1
+ },
+ "4606272036479": {
+  "id": 145929,
+  "name": "Maggi seasoning for tender chicken with garlic 30g",
+  "uom_id": 1
+ },
+ "4606272038763,4606272038770": {
+  "id": 142232,
+  "name": "Coffee Nescafe Classic Crema 95g",
+  "uom_id": 1
+ },
+ "4600680009933": {
+  "id": 112489,
+  "name": "Milk porridge Nestle Shagayka 5 cereals apple-mango-pomegranate 190 g",
+  "uom_id": 1
+ },
+ "4600680037097": {
+  "id": 128717,
+  "name": "Breakfast cereal Khrutka DUO Balls 200 g",
+  "uom_id": 1
+ },
+ "4600680036564,4600680023472": {
+  "id": 100676,
+  "name": "Cereal porridge Nestle honey apricot pieces 200g",
+  "uom_id": 1
+ },
+ "4600680036533,4600680023465": {
+  "id": 100674,
+  "name": "Porridge Nestle pear peach 200g",
+  "uom_id": 1
+ },
+ "5900452078419": {
+  "id": 112483,
+  "name": "Puree Gerber apple from 6 months 80 g",
+  "uom_id": 1
+ },
+ "7613036067072": {
+  "id": 98342,
+  "name": "Fruit puree Gerber Apple Organic 90 g",
+  "uom_id": 1
+ },
+ "7613038298658": {
+  "id": 99591,
+  "name": "NAN Expertpro Hypoallergenic 2 6m+ 800g",
+  "uom_id": 1
+ },
+ "4607006370067": {
+  "id": 144233,
+  "name": "Nestle Khrutka ready-to-eat breakfast chocolate pillows 250g",
+  "uom_id": 1
+ },
+ "4600680030005": {
+  "id": 112463,
+  "name": "Nestogen 3 from 12 months 300 g",
+  "uom_id": 1
+ },
+ "5900020023698": {
+  "id": 115420,
+  "name": "Ready-to-eat Breakfast Nestle Nesquik 225g",
+  "uom_id": 1
+ },
+ "4600680036311,4606272031245": {
+  "id": 99270,
+  "name": "Porridge Nestle multigrain 200g",
+  "uom_id": 1
+ },
+ "4601339001018,4600680030647,4601339003289": {
+  "id": 112267,
+  "name": "Seasoning Maggi Buket Priprav Universal 75g",
+  "uom_id": 1
+ },
+ "4606272010486": {
+  "id": 155354,
+  "name": "Oatmeal Nestle Bystrov Milk Assorted 240g",
+  "uom_id": 1
+ },
+ "4600680023410,4600680036465": {
+  "id": 99241,
+  "name": "Porridge Nestle Banana Pear 200g",
+  "uom_id": 1
+ },
+ "4600680012704,4600680036403": {
+  "id": 99236,
+  "name": "Multigrain Porridge Gerber Milk Blueberry Raspberry 6m 180g",
+  "uom_id": 1
+ },
+ "8593893506268": {
+  "id": 144406,
+  "name": "Chewy marmalade Bon Pari sour worms 75g",
+  "uom_id": 1
+ },
+ "4600680010632": {
+  "id": 150382,
+  "name": "Instant coffee Nescafe Classic 95g",
+  "uom_id": 1
+ },
+ "4600680010595": {
+  "id": 150547,
+  "name": "Coffee Nescafe Classic 130g",
+  "uom_id": 1
+ },
+ "5900452078426": {
+  "id": 112484,
+  "name": "Puree Gerber carrot 80 g",
+  "uom_id": 1
+ },
+ "4606272010455": {
+  "id": 155355,
+  "name": "Oatmeal Nestle Bystrov Raspberry with Milk 40g",
+  "uom_id": 1
+ },
+ "4600680001982": {
+  "id": 145720,
+  "name": "Gummy candy Bon Pari Veselye Koshmariki 75g",
+  "uom_id": 1
+ },
+ "4600680035116,4600680035192": {
+  "id": 129012,
+  "name": "Milk Chocolate Nestle Aerated 70 g",
+  "uom_id": 1
+ },
+ "4600680025605": {
+  "id": 114040,
+  "name": "Ready breakfast Khrutka Duo 460g",
+  "uom_id": 1
+ },
+ "5900020031723,5900020028020": {
+  "id": 114036,
+  "name": "Ready-to-eat Breakfast Nesquik Chocolate Balls 460g",
+  "uom_id": 1
+ },
+ "4600680029382": {
+  "id": 143259,
+  "name": "Khrutka strawberry ready-to-eat breakfast 375g",
+  "uom_id": 1
+ },
+ "4600680012278": {
+  "id": 126902,
+  "name": "Coffee Nescafe Gold Barista 170g",
+  "uom_id": 1
+ },
+ "4600680029993": {
+  "id": 112459,
+  "name": "Nestle Nestogen 2 Premium 6 months+ 1050 g",
+  "uom_id": 1
+ },
+ "8445291004450,7613034698926": {
+  "id": 112474,
+  "name": "Nestle NAN 4 Optipro 800 g",
+  "uom_id": 1
+ },
+ "4600680038230": {
+  "id": 100505,
+  "name": "Marmalade Bon Pari Sour Monsters 100g",
+  "uom_id": 1
+ },
+ "4600680036410,4600680023779": {
+  "id": 100672,
+  "name": "Porridge Nestle milk rice 200g",
+  "uom_id": 1
+ },
+ "4600680036519,4600680023434": {
+  "id": 100675,
+  "name": "Multigrain porridge Nestle apple-banana 200g",
+  "uom_id": 1
+ },
+ "4606272023776": {
+  "id": 99381,
+  "name": "Ready-to-eat breakfast Nestle Khrutka Multigrain Honey 230 g",
+  "uom_id": 1
+ },
+ "4600680035031": {
+  "id": 130353,
+  "name": "Chocolate Rossiya Coffee with Milk 75g",
+  "uom_id": 1
+ },
+ "46284006,46226907,46079787,4607150089709": {
+  "id": 113428,
+  "name": "Coffee drink Nescafe 3in1 mild 14.5g",
+  "uom_id": 1
+ },
+ "8445290140135": {
+  "id": 129092,
+  "name": "Cat food Felix Chicken and Tomato in Jelly 75g",
+  "uom_id": 1
+ },
+ "8445290149473": {
+  "id": 145120,
+  "name": "Cat Food Felix Rabbit in Jelly 75g",
+  "uom_id": 1
+ },
+ "4600680003573": {
+  "id": 98496,
+  "name": "Seasoning MAGGI Chicken bouillon 72g",
+  "uom_id": 1
+ },
+ "4600680036502,4600680023519": {
+  "id": 100673,
+  "name": "Milk porridge Nestle wheat apple and strawberry 200g",
+  "uom_id": 1
+ },
+ "4600680021805": {
+  "id": 112480,
+  "name": "Fruit puree Nestle apple plum 5 months+ 90 g",
+  "uom_id": 1
+ },
+ "4600680010557": {
+  "id": 144577,
+  "name": "Coffee Nescafe classic 500g soft pack",
+  "uom_id": 1
+ },
+ "4600680033419": {
+  "id": 127857,
+  "name": "Cat food Felix Salmon and Trout 75g",
+  "uom_id": 1
+ },
+ "4600680026282": {
+  "id": 150449,
+  "name": "Seasoning Maggi Beef with Garlic 38g",
+  "uom_id": 1
+ },
+ "4600680014340": {
+  "id": 143614,
+  "name": "Coffee Nescafe Gold Aroma Intenso 170g",
+  "uom_id": 1
+ },
+ "4600680030036": {
+  "id": 142931,
+  "name": "Nestogen 4 from 18months 300g",
+  "uom_id": 1
+ },
+ "5900452078013": {
+  "id": 112479,
+  "name": "Puree Gerber blueberry 4 months 80 g",
+  "uom_id": 1
+ },
+ "5900020031587,5900020031594": {
+  "id": 144387,
+  "name": "Ready-to-eat Breakfast Nestle Nesquik Chocolate 125g",
+  "uom_id": 1
+ },
+ "8850124025708": {
+  "id": 150454,
+  "name": "Coffee creamer Nestle Coffee-Mate 170g",
+  "uom_id": 1
+ },
+ "4601339001087": {
+  "id": 152349,
+  "name": "Dry soup Maggi Zvezdochki 54g",
+  "uom_id": 1
+ },
+ "4600680007458,4600680010564": {
+  "id": 146379,
+  "name": "Coffee Nescafe Classic 34g",
+  "uom_id": 1
+ },
+ "8445290149077": {
+  "id": 144152,
+  "name": "Cat food Felix Sensations with chicken 75g",
+  "uom_id": 1
+ },
+ "4600680033327": {
+  "id": 127855,
+  "name": "Cat food Felix Chicken and Rabbit 75g",
+  "uom_id": 1
+ },
+ "4600680000640": {
+  "id": 151768,
+  "name": "Coffee Nescafe Gold (glass jar) 190g",
+  "uom_id": 1
+ },
+ "4606272018086": {
+  "id": 114030,
+  "name": "Ready breakfast Nestle Khrutka 700g",
+  "uom_id": 1
+ },
+ "4600680029726": {
+  "id": 111972,
+  "name": "Oat porridge Bystrov Lingonberry Honey 40g",
+  "uom_id": 1
+ },
+ "4600680030623,4606272041169,4606272041176": {
+  "id": 127860,
+  "name": "Seasoning Maggi Universal 200g",
+  "uom_id": 1
+ },
+ "4600680010588": {
+  "id": 144626,
+  "name": "Coffee Nescafe classic 60g",
+  "uom_id": 1
+ },
+ "46284020,46079770,46226914,4607150089747,4600680011660": {
+  "id": 127861,
+  "name": "Coffee Nescafe 3in1 Classic 14.5g",
+  "uom_id": 1
+ },
+ "7613031568147": {
+  "id": 112452,
+  "name": "Nan Lactose Free 400 g",
+  "uom_id": 1
+ },
+ "4600680035130": {
+  "id": 129268,
+  "name": "Chocolate Nestle Almond and Raisin 75g",
+  "uom_id": 1
+ },
+ "8445291004818,7613032835460": {
+  "id": 129093,
+  "name": "Nestle NAN Optipro 4 18months 400g",
+  "uom_id": 1
+ },
+ "8593893413603": {
+  "id": 130323,
+  "name": "Gummy marmalade Bon Pari with fruit flavor Funny Bear 75g",
+  "uom_id": 1
+ },
+ "5900020042729,5900020042743": {
+  "id": 96751,
+  "name": "KitKat Chocolate Ready-to-eat Breakfast 190g",
+  "uom_id": 1
+ },
+ "8445290149527": {
+  "id": 130466,
+  "name": "Kitten food Felix Chicken in Jelly 75g",
+  "uom_id": 1
+ },
+ "4601339000769": {
+  "id": 116372,
+  "name": "Mix Maggi pasta bolognese 30g",
+  "uom_id": 1
+ },
+ "4600680251578": {
+  "id": 112486,
+  "name": "Puree Nestle apple strawberry banana from 6 months 90 g",
+  "uom_id": 1
+ },
+ "4600680035253": {
+  "id": 129091,
+  "name": "Milk chocolate Nestle Caramel and Peanuts 75g",
+  "uom_id": 1
+ },
+ "8445290149220": {
+  "id": 129087,
+  "name": "Cat food Felix Beef and Poultry in Jelly 75g",
+  "uom_id": 1
+ },
+ "4600680029979": {
+  "id": 112457,
+  "name": "Nestle Nestogen 2 Premium 6 months+ 300 g",
+  "uom_id": 1
+ },
+ "8445290452979": {
+  "id": 131076,
+  "name": "Cocoa Nesquik 420g",
+  "uom_id": 1
+ },
+ "8445291031920": {
+  "id": 112476,
+  "name": "Nestle NAN OptiPro 4 1200 g",
+  "uom_id": 1
+ },
+ "4600680029498": {
+  "id": 111971,
+  "name": "Oat porridge Bystrov Strawberry with milk 40g",
+  "uom_id": 1
+ },
+ "4600680012698,4600680036366": {
+  "id": 101162,
+  "name": "Porridge Gerber Apple Banana 6m 180g",
+  "uom_id": 1
+ },
+ "4600680001708": {
+  "id": 151504,
+  "name": "Maggi beef bouillon 75g",
+  "uom_id": 1
+ },
+ "4600680016108": {
+  "id": 145264,
+  "name": "Nestle Bystrov oatmeal Strawberry Peach Apple 35g",
+  "uom_id": 1
+ },
+ "4600680021812": {
+  "id": 112478,
+  "name": "Fruit puree Nestle apple-banana-raspberry 6 months+ 90 g",
+  "uom_id": 1
+ },
+ "4600680036168": {
+  "id": 128266,
+  "name": "Bar Goodmix caramel 40 g",
+  "uom_id": 1
+ },
+ "4600680030630,4600680001715": {
+  "id": 128763,
+  "name": "Seasoning Maggi 10 vegetables 75g",
+  "uom_id": 1
+ },
+ "46279101,46279088": {
+  "id": 112723,
+  "name": "Coffee Nescafe Raf style 17g",
+  "uom_id": 1
+ },
+ "4600680036557,4600680023489": {
+  "id": 99269,
+  "name": "Porridge Nestle banana and wild strawberry 200g",
+  "uom_id": 1
+ },
+ "4600680029948": {
+  "id": 143501,
+  "name": "Nestle Nestogen 1 300g",
+  "uom_id": 1
+ },
+ "4600680038285": {
+  "id": 100504,
+  "name": "Marmalade Bon Pari Jelly Bubbles 100g",
+  "uom_id": 1
+ },
+ "3800020453445": {
+  "id": 129119,
+  "name": "Chocolate bar KitKat Duo 64g",
+  "uom_id": 1
+ },
+ "4600680026046": {
+  "id": 143364,
+  "name": "Ready-to-eat breakfast Khrutka Banana 220g",
+  "uom_id": 1
+ },
+ "4600680003559": {
+  "id": 150712,
+  "name": "Beef broth Maggi 72g",
+  "uom_id": 1
+ },
+ "8593893118362": {
+  "id": 143079,
+  "name": "Marmalade Bon Pari Cars chewy shaped with fruit flavor 75g",
+  "uom_id": 1
+ },
+ "4600680026893": {
+  "id": 153057,
+  "name": "Seasoning Maggi Khmeli-suneli 20g",
+  "uom_id": 1
+ },
+ "7613032477530,8445291009158": {
+  "id": 112467,
+  "name": "Nan Optipro 2 6 months+ 800 g",
+  "uom_id": 1
+ },
+ "4600680025599": {
+  "id": 114038,
+  "name": "Ready breakfast Khrutka Duo 650g",
+  "uom_id": 1
+ },
+ "4600680027296,4600680025360": {
+  "id": 130140,
+  "name": "Cocoa Khrutka Chocolate 200g",
+  "uom_id": 1
+ },
+ "4600680026022": {
+  "id": 145445,
+  "name": "Ready-to-eat breakfast Khrutka 210g",
+  "uom_id": 1
+ },
+ "4600680035314": {
+  "id": 151711,
+  "name": "Seasoning Maggi Oriental Spices 70g",
+  "uom_id": 1
+ },
+ "4600680034560": {
+  "id": 130191,
+  "name": "Dark chocolate Nestle 70% 75g",
+  "uom_id": 1
+ },
+ "4600680035086": {
+  "id": 130354,
+  "name": "Milk chocolate Rossiya Aerated 70g",
+  "uom_id": 1
+ },
+ "4600680025568": {
+  "id": 114039,
+  "name": "Ready breakfast Khrutka Chocolate 650g",
+  "uom_id": 1
+ },
+ "4606272036455": {
+  "id": 142889,
+  "name": "Maggi Mix for Italian-style Tender Chicken Breast Fillet 30.6g",
+  "uom_id": 1
+ },
+ "8445290149459": {
+  "id": 99383,
+  "name": "Cat food Felix Lamb in Jelly 75 g",
+  "uom_id": 1
+ },
+ "4600680034591": {
+  "id": 130260,
+  "name": "Dark Chocolate Rossiya 75g",
+  "uom_id": 1
+ },
+ "4606272023752": {
+  "id": 114031,
+  "name": "Ready breakfast Khrutka Rings 210g",
+  "uom_id": 1
+ },
+ "4600680029375": {
+  "id": 114035,
+  "name": "Ready breakfast Khrutka strawberry banana 210g",
+  "uom_id": 1
+ },
+ "4600680023496,4600680036526": {
+  "id": 99235,
+  "name": "Porridge Nestle Apple Raspberry 6m 200g",
+  "uom_id": 1
+ },
+ "4600680013268": {
+  "id": 144534,
+  "name": "Gummy candies Bon Pari Avocado 100g",
+  "uom_id": 1
+ },
+ "4600680008202": {
+  "id": 144949,
+  "name": "Gummy candies Bon Pari unicorn land fruit flavour 100g",
+  "uom_id": 1
+ },
+ "4600680005126,4600680036342": {
+  "id": 101163,
+  "name": "Porridge Gerber Dairy-free Corn 5m+ 180g",
+  "uom_id": 1
+ },
+ "4600680028101": {
+  "id": 98528,
+  "name": "Bouillon Maggi with chicken and herbs 70g",
+  "uom_id": 1
+ },
+ "4600680012711,4600680037476": {
+  "id": 101165,
+  "name": "Porridge Gerber Milk Banana Plum 6m 180g",
+  "uom_id": 1
+ },
+ "4600680005218,4600680036373": {
+  "id": 112488,
+  "name": "Porridge Gerber cereal apple plum 6 months+ 180 g",
+  "uom_id": 1
+ },
+ "4600680028095": {
+  "id": 98549,
+  "name": "Bouillon Maggi Beef 70g",
+  "uom_id": 1
+ },
+ "4600680026213": {
+  "id": 129975,
+  "name": "Cocoa Khrutka Chocolate 250g",
+  "uom_id": 1
+ },
+ "7613034080028": {
+  "id": 112456,
+  "name": "Nestle NAN 3 Hypoallergenic 12 months 400 g",
+  "uom_id": 1
+ },
+ "8445290521408": {
+  "id": 130956,
+  "name": "Cocoa Nesquik 200g",
+  "uom_id": 1
+ },
+ "4606272010738": {
+  "id": 155353,
+  "name": "Oatmeal Nestle Bystrov Assorted Blueberry Strawberry Peach 240g",
+  "uom_id": 1
+ },
+ "4600680013619": {
+  "id": 142297,
+  "name": "Coffee Nescafe Gold Aroma 85g",
+  "uom_id": 1
+ },
+ "4600680251639": {
+  "id": 112487,
+  "name": "Puree Nestle apple from 4 months 90 g",
+  "uom_id": 1
+ },
+ "4601339002626": {
+  "id": 141957,
+  "name": "Maggi seasoning Meatballs 54g",
+  "uom_id": 1
+ },
+ "4600680005188,4600680036359,4600680037438": {
+  "id": 101164,
+  "name": "Porridge Gerber Corn flour with pumpkin and apricot 180g",
+  "uom_id": 1
+ },
+ "4600680007175": {
+  "id": 152174,
+  "name": "Marmalade Bon Pari Zabavny Medvezhonok 120g",
+  "uom_id": 1
+ },
+ "4600680035819": {
+  "id": 100501,
+  "name": "Marmalade Bon Pari Sour Paws 75g",
+  "uom_id": 1
+ },
+ "4600680034966": {
+  "id": 114556,
+  "name": "Milk chocolate Rossiya 75g",
+  "uom_id": 1
+ },
+ "3800020491577": {
+  "id": 96753,
+  "name": "KitKat chocolate with hazelnut 99g",
+  "uom_id": 1
+ },
+ "4600680036977": {
+  "id": 99294,
+  "name": "Coffee Nescafe Gold 160g",
+  "uom_id": 1
+ },
+ "4600680001913": {
+  "id": 152683,
+  "name": "Marmalade Bon Pari Sour Snakes Fruits 120g",
+  "uom_id": 1
+ },
+ "4600680029559": {
+  "id": 151516,
+  "name": "Nestle Bystrov peach plum oatmeal porridge 40g",
+  "uom_id": 1
+ },
+ "4600680036472,4600680023427": {
+  "id": 152335,
+  "name": "Milk porridge Nestle oat with apple 200g",
+  "uom_id": 1
+ },
+ "7613032024918,7613039598337": {
+  "id": 112468,
+  "name": "Nestle NAN Optipro 1 400 g",
+  "uom_id": 1
+ },
+ "46220714,4600680011004": {
+  "id": 99026,
+  "name": "Coffee Nescafe Latte 18g",
+  "uom_id": 1
+ },
+ "5900020013491": {
+  "id": 115517,
+  "name": "Breakfast cereal Nesquik Duo 225g",
+  "uom_id": 1
+ },
+ "4600680030043": {
+  "id": 112464,
+  "name": "Nestle Nestogen 4 Premium 18 months+ 600 g",
+  "uom_id": 1
+ },
+ "3800020411087": {
+  "id": 96748,
+  "name": "KitKat Salted Caramel chocolate 99g",
+  "uom_id": 1
+ },
+ "4600680030029": {
+  "id": 142913,
+  "name": "Nestle Nestogen 3 12months+ 900g",
+  "uom_id": 1
+ },
+ "4600680030050": {
+  "id": 112462,
+  "name": "Nestle Nestogen 4 Premium 18 months+ 900 g",
+  "uom_id": 1
+ },
+ "4600680012681": {
+  "id": 112490,
+  "name": "Porridge Gerber cereal-apple-raspberry 6 months 180 g",
+  "uom_id": 1
+ },
+ "7613032477493,8445291009875": {
+  "id": 112465,
+  "name": "Nestle Nan 2 OptiPro 6 months+ 400 g",
+  "uom_id": 1
+ },
+ "4600680030012,4600680012179": {
+  "id": 112264,
+  "name": "Baby milk formula Nestle Nestogen 3 12months+ 600g",
+  "uom_id": 1
+ },
+ "4607065711788": {
+  "id": 144968,
+  "name": "Dr.Korner crispbreads 100g",
+  "uom_id": 1
+ },
+ "4607065714505": {
+  "id": 152477,
+  "name": "Dr.Korner corn and rice crispbreads 90g",
+  "uom_id": 1
+ },
+ "4607065718039": {
+  "id": 113928,
+  "name": "Crispbreads Dr.Korner rice paprika chili 80g",
+  "uom_id": 1
+ },
+ "4605082001745": {
+  "id": 131381,
+  "name": "Forest berries roll Russkiy Biskvit 300g",
+  "uom_id": 1
+ },
+ "4605082001721": {
+  "id": 153136,
+  "name": "Cake Russkiy Biskvit with condensed milk 225g",
+  "uom_id": 1
+ },
+ "4605082000526": {
+  "id": 142053,
+  "name": "Cake R. biskvit Cocoa 225g",
+  "uom_id": 1
+ },
+ "4605082000571": {
+  "id": 141909,
+  "name": "Cupcake Russkiy Biskvit Strawberry Sponge Cake 225g",
+  "uom_id": 1
+ },
+ "8694587132623": {
+  "id": 127841,
+  "name": "Seasoning Kent Boringer Beef bouillon 90g",
+  "uom_id": 1
+ },
+ "8694587132616": {
+  "id": 127835,
+  "name": "Seasoning Kent Boringer Chicken bouillon 90g",
+  "uom_id": 1
+ },
+ "8694587110508": {
+  "id": 127834,
+  "name": "Seasoning Kent Boringer Chicken meat 10g",
+  "uom_id": 1
+ },
+ "8690133006950": {
+  "id": 113900,
+  "name": "Olive Oil Kent Pomace 250ml",
+  "uom_id": 1
+ },
+ "8694587157862": {
+  "id": 130705,
+  "name": "Baking powder Kent Boringer 18g",
+  "uom_id": 1
+ },
+ "8694587102176": {
+  "id": 126869,
+  "name": "Kent baking powder 10g",
+  "uom_id": 1
+ },
+ "8694587101186": {
+  "id": 151639,
+  "name": "Vanilla sugar Kent 5g",
+  "uom_id": 1
+ },
+ "8694587102305": {
+  "id": 98545,
+  "name": "Cocoa Kent Boringer Cacao 25g",
+  "uom_id": 1
+ },
+ "8694587160565": {
+  "id": 114177,
+  "name": "Chocolate paste Kent Boringer 250 g",
+  "uom_id": 1
+ },
+ "8694587150764": {
+  "id": 114175,
+  "name": "Chocolate paste Kent Hazelnut 400 g",
+  "uom_id": 1
+ },
+ "4870200920592": {
+  "id": 150927,
+  "name": "Korona premium quality flour 1kg",
+  "uom_id": 1
+ },
+ "4870200920608": {
+  "id": 141725,
+  "name": "Premium flour Korona 2kg",
+  "uom_id": 1
+ },
+ "4870200920813": {
+  "id": 114168,
+  "name": "Flour first grade Korona 2kg",
+  "uom_id": 1
+ },
+ "7622210364647,8690515008329": {
+  "id": 130869,
+  "name": "Dragee Milka Bonibon 24.3g",
+  "uom_id": 1
+ },
+ "7622202035630": {
+  "id": 129958,
+  "name": "Dragee Milka Bonibon Chocolate 36g",
+  "uom_id": 1
+ },
+ "7622201137861": {
+  "id": 145038,
+  "name": "Chewing gum Relax Peppermint 13.5 g",
+  "uom_id": 1
+ },
+ "7622210824103": {
+  "id": 130994,
+  "name": "Chewing gum Relax Peppermint 13.5g",
+  "uom_id": 1
+ },
+ "7622201137908": {
+  "id": 131366,
+  "name": "Chewing gum Relax Strawberry 13.5g",
+  "uom_id": 1
+ },
+ "7622201137823": {
+  "id": 151421,
+  "name": "Chewing gum Relax Tropical 13.5g",
+  "uom_id": 1
+ },
+ "7622210826374": {
+  "id": 152365,
+  "name": "Chewing gum Relax Watermelon 13.5g",
+  "uom_id": 1
+ },
+ "8691375671746": {
+  "id": 144056,
+  "name": "Margarine Ona 200g",
+  "uom_id": 1
+ },
+ "8690566507789": {
+  "id": 97307,
+  "name": "Margarine Ona Saryog' 200g",
+  "uom_id": 1
+ },
+ "4780030200071": {
+  "id": 130486,
+  "name": "Coffee beans Jum Espresso Vending 1000g",
+  "uom_id": 1
+ },
+ "4780033800018": {
+  "id": 126839,
+  "name": "Natural roasted coffee beans ORO 1000 g",
+  "uom_id": 1
+ },
+ "8005110060007": {
+  "id": 141866,
+  "name": "Tomato paste Mutti peeled tomatoes 400g",
+  "uom_id": 1
+ },
+ "8005110551215": {
+  "id": 151029,
+  "name": "Mutti Pizza Aromatica sauce 400g",
+  "uom_id": 1
+ },
+ "8016419155011": {
+  "id": 145097,
+  "name": "Pasta Happy Pasta Cuoricini 500g",
+  "uom_id": 1
+ },
+ "8016419156162": {
+  "id": 141988,
+  "name": "Pasta Dalla Costa Bio Tricolore 250 g",
+  "uom_id": 1
+ },
+ "8001060001978": {
+  "id": 152975,
+  "name": "Tomatoes Pomodori Secchi 280g",
+  "uom_id": 1
+ },
+ "8016419002315": {
+  "id": 145971,
+  "name": "Pasta Dalla Costa Maccheroni 500g",
+  "uom_id": 1
+ },
+ "8001060005273": {
+  "id": 144369,
+  "name": "Pesto sauce Sacla Alla Rucola glass jar 190 g",
+  "uom_id": 1
+ },
+ "8007270156101": {
+  "id": 151181,
+  "name": "Olive oil SANASA 5l",
+  "uom_id": 1
+ },
+ "8007270501017": {
+  "id": 130815,
+  "name": "Olive oil Costa d'Oro Extra Virgin 750ml",
+  "uom_id": 1
+ },
+ "8056737110132": {
+  "id": 144224,
+  "name": "Sauce Villa Modena from balsamic vinegar plastic bottle 500ml",
+  "uom_id": 1
+ },
+ "8001060375109": {
+  "id": 151077,
+  "name": "Sacla Classic Basil Pesto Sauce glass jar 190g",
+  "uom_id": 1
+ },
+ "8007270009667": {
+  "id": 129891,
+  "name": "Olive oil Costa d'Oro Extra Virgin 250 ml",
+  "uom_id": 1
+ },
+ "8016419128114": {
+  "id": 145888,
+  "name": "Pasta Dalla Costa Travel with spinach and tomato egg free 250g",
+  "uom_id": 1
+ },
+ "8005110550508": {
+  "id": 144578,
+  "name": "Tomatoes Mutti Cherry 400g",
+  "uom_id": 1
+ },
+ "4780067800282": {
+  "id": 150551,
+  "name": "Turkish Delight Chinar 500g",
+  "uom_id": 1
+ },
+ "4780067800121": {
+  "id": 145861,
+  "name": "Turkish delight with raisins 200g",
+  "uom_id": 1
+ },
+ "4780067800237": {
+  "id": 145379,
+  "name": "Fruit flavored Turkish delight 200g",
+  "uom_id": 1
+ },
+ "4780064380039": {
+  "id": 145509,
+  "name": "Granola bar pistachio 35g",
+  "uom_id": 1
+ },
+ "4780064380190": {
+  "id": 150418,
+  "name": "EcoLab protein bar 50g",
+  "uom_id": 1
+ },
+ "4780064380657": {
+  "id": 128968,
+  "name": "HA! Banana-Cherry Protein Bar 50 g",
+  "uom_id": 1
+ },
+ "4780064380640": {
+  "id": 128967,
+  "name": "HA! Mango Protein Bar 50 g",
+  "uom_id": 1
+ },
+ "4780064380138,4780064380164": {
+  "id": 131005,
+  "name": "Protein bar B-Strong 50g",
+  "uom_id": 1
+ },
+ "4780064380664": {
+  "id": 144025,
+  "name": "Protein bar HA! 50g",
+  "uom_id": 1
+ },
+ "4780064380299": {
+  "id": 114539,
+  "name": "Fruit and nut bar Fruit Shake cranberry-almond-apple-cinnamon-grape 30g",
+  "uom_id": 1
+ },
+ "4780064380633": {
+  "id": 152630,
+  "name": "HA! coconut flavored protein bar 50g",
+  "uom_id": 1
+ },
+ "4780064380053": {
+  "id": 145750,
+  "name": "Protein bar Granola 35g",
+  "uom_id": 1
+ },
+ "4780064380275": {
+  "id": 114537,
+  "name": "Fruit and nut bar Fruit Shake coconut-almond-apricot-apple-grape 30g",
+  "uom_id": 1
+ },
+ "4780015344264": {
+  "id": 97463,
+  "name": "Chia Biolavka.uz 400g",
+  "uom_id": 1
+ },
+ "2200000028815,4780015343391,4780015343991": {
+  "id": 144920,
+  "name": "Biolavka green buckwheat 1kg",
+  "uom_id": 1
+ },
+ "4780015344684": {
+  "id": 111655,
+  "name": "Himalayan pink salt Biolavka.uz medium grind 700 g",
+  "uom_id": 1
+ },
+ "4780015344752": {
+  "id": 97448,
+  "name": "Flax Seeds Biolavka.uz 400g",
+  "uom_id": 1
+ },
+ "4780015344660": {
+  "id": 98108,
+  "name": "Dried cranberries Biolavka.uz 250g",
+  "uom_id": 1
+ },
+ "4780015344141,4780015343533": {
+  "id": 152162,
+  "name": "Biolavka.uz almond flour 300g",
+  "uom_id": 1
+ },
+ "4780015344622": {
+  "id": 142251,
+  "name": "Black rice Biolavka.uz 500g",
+  "uom_id": 1
+ },
+ "4780015343885": {
+  "id": 146247,
+  "name": "Biolavka.uz dark agave syrup 250ml",
+  "uom_id": 1
+ },
+ "4780015343892": {
+  "id": 143409,
+  "name": "Agave syrup Biolavka.uz light syrup 250ml",
+  "uom_id": 1
+ },
+ "4780015343984,4780015344984": {
+  "id": 97472,
+  "name": "Chia Seeds Biolavka.uz 1kg",
+  "uom_id": 1
+ },
+ "4780015344646": {
+  "id": 144316,
+  "name": "Biolavka.uz pink salt 700g",
+  "uom_id": 1
+ },
+ "4780015344615": {
+  "id": 150999,
+  "name": "Quinoa Grains Biolavka.UZ 500g",
+  "uom_id": 1
+ },
+ "4780015344226": {
+  "id": 153296,
+  "name": "Quinoa cereal Biolavka.uz 500g",
+  "uom_id": 1
+ },
+ "4607084357349": {
+  "id": 100146,
+  "name": "Cake Orion Bungo Chocolate 120g",
+  "uom_id": 1
+ },
+ "4640238870585": {
+  "id": 127752,
+  "name": "Beef broth Doshirak 90g",
+  "uom_id": 1
+ },
+ "4640238870592": {
+  "id": 127753,
+  "name": "Mushroom broth Doshirak 90g",
+  "uom_id": 1
+ },
+ "4640238870578": {
+  "id": 127754,
+  "name": "Chicken broth Doshirak 90g",
+  "uom_id": 1
+ },
+ "4640238870622": {
+  "id": 127262,
+  "name": "Cream Soup Doshirak Italian Style Mushroom 23g",
+  "uom_id": 1
+ },
+ "4640238870615": {
+  "id": 127263,
+  "name": "Cream Soup Doshirak Swiss Style Cheese 23g",
+  "uom_id": 1
+ },
+ "4810268059452": {
+  "id": 131224,
+  "name": "Sweet cream butter Brest-Litovsk 82.5% 360g",
+  "uom_id": 1
+ },
+ "4810268050503": {
+  "id": 146047,
+  "name": "Butter Brest-Litovsk 82.5% 1kg",
+  "uom_id": 1
+ },
+ "4810268035821": {
+  "id": 143863,
+  "name": "Brest-Litovsk Tilsiter semi-hard cheese 45% 150g",
+  "uom_id": 1
+ },
+ "4810268035326": {
+  "id": 150849,
+  "name": "Semi-hard cheese Brest-Litovsk Dutch 45% 200g",
+  "uom_id": 1
+ },
+ "4810268035265": {
+  "id": 145817,
+  "name": "Cheese Brest-Litovsk Rossiyskiy 50% 200g",
+  "uom_id": 1
+ },
+ "4810268023378": {
+  "id": 141786,
+  "name": "Curd paste Savushkin Almond-Coconut 3.5% 120g",
+  "uom_id": 1
+ },
+ "4810268061066,4810268032943": {
+  "id": 96960,
+  "name": "Cheese Laskovoe leto Creamy 350g",
+  "uom_id": 1
+ },
+ "4780068851825": {
+  "id": 142183,
+  "name": "Cookies Deya with creamy filling 100g",
+  "uom_id": 1
+ },
+ "4780068851443": {
+  "id": 142184,
+  "name": "Cookies Deya Dark with creamy filling 100g",
+  "uom_id": 1
+ },
+ "4780029692146,4780029696953": {
+  "id": 141443,
+  "name": "Croissant Deya Ketler Raspberry 40g",
+  "uom_id": 1
+ },
+ "4780029696526": {
+  "id": 128692,
+  "name": "Wafers Captain Miller Max Size Brownie",
+  "uom_id": 1
+ },
+ "4780029697028": {
+  "id": 127848,
+  "name": "Dark chocolate wafers Captain Miller Max Size",
+  "uom_id": 1
+ },
+ "4780029692108": {
+  "id": 96864,
+  "name": "Croissant Ketler Strawberry 45g",
+  "uom_id": 1
+ },
+ "4780029694812": {
+  "id": 152571,
+  "name": "Deya Miller Captain wafer candies 40g",
+  "uom_id": 1
+ },
+ "4780068851641": {
+  "id": 130028,
+  "name": "Chocolate candies Deya Trocler Sesame",
+  "uom_id": 1
+ },
+ "4780068850132": {
+  "id": 143307,
+  "name": "Candies Deya Trocler 500g",
+  "uom_id": 1
+ },
+ "4780068850156": {
+  "id": 151796,
+  "name": "Deya Costa! Chocolate Candies 500g",
+  "uom_id": 1
+ },
+ "4780068851269": {
+  "id": 129967,
+  "name": "Chocolate candies Deya Taggis Melon 500g",
+  "uom_id": 1
+ },
+ "4823077605215": {
+  "id": 129354,
+  "name": "Gummy candies Roshen 1kg",
+  "uom_id": 1
+ },
+ "8690559029663,8690559015178": {
+  "id": 101255,
+  "name": "Dardanel tuna in its own juice 150g",
+  "uom_id": 1
+ },
+ "8690559020516": {
+  "id": 112381,
+  "name": "Dardanel Ton tuna 140g",
+  "uom_id": 1
+ },
+ "8690559024279": {
+  "id": 152919,
+  "name": "Tuna Dardanel chunks in olive oil 150g",
+  "uom_id": 1
+ },
+ "8693354004477": {
+  "id": 141608,
+  "name": "Sauce Doganay Nare 680g",
+  "uom_id": 1
+ },
+ "8691573099878": {
+  "id": 114341,
+  "name": "Sauce Burcu Napoliten for pasta 310 g",
+  "uom_id": 1
+ },
+ "8693354001049": {
+  "id": 131106,
+  "name": "Pomegranate sauce Doganay Nare 340g",
+  "uom_id": 1
+ },
+ "8693354002053": {
+  "id": 143187,
+  "name": "DOGANAY NARE lemon sauce 500ml",
+  "uom_id": 1
+ },
+ "8691573076053": {
+  "id": 114365,
+  "name": "Pizza Sauce Burcu with basil 580g",
+  "uom_id": 1
+ },
+ "8801043054768,8801043952965": {
+  "id": 150534,
+  "name": "Noodles Nongshim Kimchi 120g",
+  "uom_id": 1
+ },
+ "8801052202259": {
+  "id": 150749,
+  "name": "Seaweed Daesang Dried for Soup 50g",
+  "uom_id": 1
+ },
+ "8801043157711": {
+  "id": 152040,
+  "name": "Ramen Neoguri Nongshim Seafood-Spicy 120g",
+  "uom_id": 1
+ },
+ "8801043157759": {
+  "id": 144748,
+  "name": "Nongshim ramyun 124g",
+  "uom_id": 1
+ },
+ "8801043157735": {
+  "id": 150380,
+  "name": "Noodles Nongshim Ansung 125g",
+  "uom_id": 1
+ },
+ "8809550481442": {
+  "id": 98438,
+  "name": "Granulated seaweed flakes 70g",
+  "uom_id": 1
+ },
+ "8801043022705": {
+  "id": 150287,
+  "name": "Ramen Nongshim Vegetable 112g",
+  "uom_id": 1
+ },
+ "031146042517": {
+  "id": 145062,
+  "name": "Noodles Nongshim 101 g",
+  "uom_id": 1
+ },
+ "8801043157728": {
+  "id": 143718,
+  "name": "Noodles Chapaghetti Chajangmyun 140g",
+  "uom_id": 1
+ },
+ "4660085515835": {
+  "id": 143777,
+  "name": "M&Ms with Peanuts 145g",
+  "uom_id": 1
+ },
+ "4660085515842": {
+  "id": 150700,
+  "name": "M&Ms with milk chocolate 145g",
+  "uom_id": 1
+ }
+}

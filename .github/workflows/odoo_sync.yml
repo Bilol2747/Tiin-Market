@@ -1,0 +1,66 @@
+name: Invan → Odoo zakas sinxronizatsiyasi
+
+# Invan'da Bilol Ziyodullaev nomidan ochilgan (va "New" emas, kamida "Open"
+# holatidagi) har bir ta'minotchi buyurtmasini Odoo (staging)ga ham ko'chiradi
+# — confirm (purchase) holatida, lekin kiruvchi hujjat (receipt/prixod)
+# tasdiqlanmasdan. Mantiq: zakas/odoo_watch.js + zakas/odoo_sync.js.
+#
+# Har 5 daqiqada ishga tushadi; buyurtma Invan'da yaratilganiga 10 daqiqadan
+# kam bo'lsa hali o'tkazib yuboriladi (tuzatish uchun vaqt qolsin degan
+# foydalanuvchi talabi, 2026-12-10) — keyingi ishga tushirishda qayta
+# tekshiriladi. Bitta buyurtma hech qachon ikki marta ko'chirilmaydi
+# (zakas/_odoo_synced_orders.json holat fayli orqali — bu fayl GIT'GA
+# COMMIT QILINADI, aks holda har runner'da holat yo'qolib, takror ko'chirish
+# xavfi tug'iladi).
+#
+# GitHub'ning o'z `schedule:` trigeri ATAYLAB ishlatilmagan — bu loyihada
+# allaqachon bir necha marta soat/soatlab kechikkani kuzatilgan
+# (meva_zakas.yml, project-zakas-continuous-control-2026-09.md). Shuning
+# o'rniga cron-job.org tashqi xizmati shu workflow'ning `workflow_dispatch`
+# API'sini har 5 daqiqada chaqiradi (xuddi "Zakas nazorati" job'idek).
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: odoo-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Repo'ni olish
+        uses: actions/checkout@v4
+
+      - name: Node o'rnatish
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Invan token faylini tayyorlash
+        env:
+          INVAN_API_TOKEN: ${{ secrets.INVAN_API_TOKEN }}
+        run: printf '%s' "$INVAN_API_TOKEN" > api_token.txt
+
+      - name: Odoo API key faylini tayyorlash
+        env:
+          ODOO_STAGING_API_KEY: ${{ secrets.ODOO_STAGING_API_KEY }}
+        run: |
+          mkdir -p "$HOME/.tiin-secrets"
+          printf '%s' "$ODOO_STAGING_API_KEY" > "$HOME/.tiin-secrets/odoo_staging_api_key.txt"
+
+      - name: Kuzatuvchini ishga tushirish
+        run: node zakas/odoo_watch.js
+
+      - name: Holat faylini commit qilish (o'zgargan bo'lsa)
+        run: |
+          if ! git diff --quiet -- zakas/_odoo_synced_orders.json zakas/_odoo_supplier_map.json zakas/_odoo_product_map.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add zakas/_odoo_synced_orders.json zakas/_odoo_supplier_map.json zakas/_odoo_product_map.json
+            git commit -m "Odoo sync holatini yangilash [skip ci]"
+            git push
+          else
+            echo "O'zgarish yo'q — commit qilinmadi."
+          fi
