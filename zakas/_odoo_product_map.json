@@ -3338,5 +3338,40 @@
   "id": 113066,
   "name": "Paper towel Familia XXL 2-ply 1pcs",
   "uom_id": 1
+ },
+ "8690511122913": {
+  "id": 155619,
+  "name": "Cleaning agent ABC with ammonia 750ml",
+  "uom_id": 1
+ },
+ "4780023586281": {
+  "id": 142076,
+  "name": "Liquid Soap Blackberry Mousse 500g",
+  "uom_id": 1
+ },
+ "4780023586298": {
+  "id": 150691,
+  "name": "Liquid soap Olivia Orchid 500ml",
+  "uom_id": 1
+ },
+ "4780023586274": {
+  "id": 141767,
+  "name": "Liquid soap Olivia Strawberry Jam 500ml",
+  "uom_id": 1
+ },
+ "4780023586342": {
+  "id": 141953,
+  "name": "Liquid soap Olivia Magnolia 1l",
+  "uom_id": 1
+ },
+ "4780023586335": {
+  "id": 141661,
+  "name": "Liquid soap Olivia Orchid-Coconut 1l",
+  "uom_id": 1
+ },
+ "4780023586311": {
+  "id": 144382,
+  "name": "Liquid soap Olivia Strawberry 1 l",
+  "uom_id": 1
  }
 }

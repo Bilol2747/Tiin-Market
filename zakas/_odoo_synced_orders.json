@@ -342,5 +342,17 @@
   "odooName": "P00133",
   "syncedAt": "2026-12-12T10:20:53.678Z",
   "ok": true
+ },
+ "25019": {
+  "odooId": 135,
+  "odooName": "P00135",
+  "syncedAt": "2026-12-12T10:55:39.913Z",
+  "ok": true
+ },
+ "25020": {
+  "odooId": 134,
+  "odooName": "P00134",
+  "syncedAt": "2026-12-12T10:55:37.998Z",
+  "ok": true
  }
 }
