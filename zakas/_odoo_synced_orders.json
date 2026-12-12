@@ -276,22 +276,22 @@
   "ok": true
  },
  "24912": {
-  "syncedAt": "2026-12-12T09:05:45.624Z",
+  "syncedAt": "2026-12-12T09:11:00.561Z",
   "ok": false,
   "reason": "Hech bir tovar Odoo mahsulotiga moslanmadi."
  },
  "24916": {
-  "syncedAt": "2026-12-12T09:05:45.027Z",
+  "syncedAt": "2026-12-12T09:10:59.964Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"OOO ''PROFIT EXPERT'' Kosmetika ot Svobodi(lichnaya gigiyena)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "24917": {
-  "syncedAt": "2026-12-12T09:05:44.628Z",
+  "syncedAt": "2026-12-12T09:10:59.564Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"OOO ''PROFIT EXPERT'' Kosmetika ot Svobodi(lichnaya gigiyena)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "24919": {
-  "syncedAt": "2026-12-12T09:05:44.229Z",
+  "syncedAt": "2026-12-12T09:10:59.164Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"ENM INFIN Mas''uliyati cheklangan jamiyat (Bulut)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"ENM INFIN\" MCHJ (50%, id 402) | \"FB DISTRIBUTORS GROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT (40%, id 273) | \"SAPHIR GROUP\" MAS`ULIYATI CHEKLANGAN JAMIYAT (40%, id 158) | \"AKTASH WATER\" MAS'ULIYATI CHEKLANGAN JAMIYAT (33%, id 151) | \"AURUM IMPERIUM\" MAS'ULIYATI CHEKLANGAN JAMIYAT (33%, id 307)"
  },
