@@ -3278,5 +3278,65 @@
   "id": 145957,
   "name": "Nuppi lactose-free formula 350g 0-12 months",
   "uom_id": 1
+ },
+ "8690536907755": {
+  "id": 113109,
+  "name": "Wet wipes Bingo Lemon 96pcs",
+  "uom_id": 1
+ },
+ "8690536908288": {
+  "id": 155299,
+  "name": "Bingo Wet cleansing towels Lovely 96pcs",
+  "uom_id": 1
+ },
+ "8690536924271": {
+  "id": 113108,
+  "name": "Degreaser spray Bingo 900ml",
+  "uom_id": 1
+ },
+ "8690536924288": {
+  "id": 113107,
+  "name": "Spray Bingo Anti-limescale 900ml",
+  "uom_id": 1
+ },
+ "8690536063161": {
+  "id": 97033,
+  "name": "Handkerchiefs Papia Classic 10x10",
+  "uom_id": 1
+ },
+ "4604857000235": {
+  "id": 97034,
+  "name": "Paper Towels Papia 3-ply 2 rolls",
+  "uom_id": 1
+ },
+ "4604857000242": {
+  "id": 97059,
+  "name": "Paper towels Papia 3-ply 4 rolls",
+  "uom_id": 1
+ },
+ "4604857001843": {
+  "id": 97053,
+  "name": "Paper towel Papia Deluxe 4-ply 1 roll",
+  "uom_id": 1
+ },
+ "4604857001232": {
+  "id": 97058,
+  "name": "Toilet paper Papia Deluxe Dolce Vita 4-ply 8 rolls",
+  "uom_id": 1
+ },
+ "4604857002321": {
+  "id": 155288,
+  "name": "Toilet paper Papia Platinum 5-ply 8pcs",
+  "uom_id": 1
+ },
+ "8690536065547": {
+  "id": 97941,
+  "name": "Paper Towel Familia Bamboo 1 roll",
+  "uom_id": 1
+ },
+ "4604857000563": {
+  "id": 113066,
+  "name": "Paper towel Familia XXL 2-ply 1pcs",
+  "uom_id": 1
  }
 }
