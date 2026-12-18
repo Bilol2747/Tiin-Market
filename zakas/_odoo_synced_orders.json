@@ -1074,7 +1074,7 @@
   "ok": true
  },
  "25362": {
-  "syncedAt": "2026-12-18T12:51:15.428Z",
+  "syncedAt": "2026-12-18T12:55:54.873Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"OOO Kids Plate Distribution\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"KID`S PLATE DISTRIBUTION\" MCHJ (33%, id 291)"
  },
@@ -1091,12 +1091,12 @@
   "ok": true
  },
  "25373": {
-  "syncedAt": "2026-12-18T12:51:15.029Z",
+  "syncedAt": "2026-12-18T12:55:54.473Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Asqarov Dilmurod (Hisobdor shaxs)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25374": {
-  "syncedAt": "2026-12-18T12:51:14.631Z",
+  "syncedAt": "2026-12-18T12:55:54.074Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Rasulbek Matrasulov (Hisobdor) Bozor\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
@@ -1137,17 +1137,17 @@
   "ok": true
  },
  "25405": {
-  "syncedAt": "2026-12-18T12:51:14.228Z",
+  "syncedAt": "2026-12-18T12:55:53.674Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25406": {
-  "syncedAt": "2026-12-18T12:51:13.829Z",
+  "syncedAt": "2026-12-18T12:55:53.273Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25408": {
-  "syncedAt": "2026-12-18T12:51:13.429Z",
+  "syncedAt": "2026-12-18T12:55:52.874Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"''FIRSTGROUP'' MCHJ (№ 81/5470-O от 09.01.2023г) (Jokey, TESS)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"FIRSTGROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT XORIJIY KORXONA (25%, id 229)"
  },
@@ -1198,7 +1198,7 @@
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Jamshid (OPTOM) №045 от 01.05.2023 MULKI TURON\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25435": {
-  "syncedAt": "2026-12-18T12:51:13.232Z",
+  "syncedAt": "2026-12-18T12:55:52.675Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Afrosiab Optimal (INFINITIVE PROGRES BUSINESS)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  }
