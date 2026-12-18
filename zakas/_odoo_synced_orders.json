@@ -1074,7 +1074,7 @@
   "ok": true
  },
  "25362": {
-  "syncedAt": "2026-12-18T11:15:59.845Z",
+  "syncedAt": "2026-12-18T11:21:08.460Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"OOO Kids Plate Distribution\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"KID`S PLATE DISTRIBUTION\" MCHJ (33%, id 291)"
  },
@@ -1091,12 +1091,12 @@
   "ok": true
  },
  "25373": {
-  "syncedAt": "2026-12-18T11:15:59.446Z",
+  "syncedAt": "2026-12-18T11:21:08.059Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Asqarov Dilmurod (Hisobdor shaxs)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25374": {
-  "syncedAt": "2026-12-18T11:15:59.049Z",
+  "syncedAt": "2026-12-18T11:21:07.659Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Rasulbek Matrasulov (Hisobdor) Bozor\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
@@ -1137,17 +1137,17 @@
   "ok": true
  },
  "25405": {
-  "syncedAt": "2026-12-18T11:15:58.650Z",
+  "syncedAt": "2026-12-18T11:21:07.259Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25406": {
-  "syncedAt": "2026-12-18T11:15:58.250Z",
+  "syncedAt": "2026-12-18T11:21:06.860Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25408": {
-  "syncedAt": "2026-12-18T11:15:57.847Z",
+  "syncedAt": "2026-12-18T11:21:06.384Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"''FIRSTGROUP'' MCHJ (№ 81/5470-O от 09.01.2023г) (Jokey, TESS)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"FIRSTGROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT XORIJIY KORXONA (25%, id 229)"
  },
@@ -1170,8 +1170,20 @@
   "ok": true
  },
  "25417": {
-  "syncedAt": "2026-12-18T11:15:57.671Z",
+  "syncedAt": "2026-12-18T11:21:06.185Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"Anhor Biznes Trade договор №15х47 от 26.09.2022 (Aziz Alpenland)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"BORA BIZNES\" MCHJ (33%, id 154) | \"UNIGEL BIZNES\" MCHJ (33%, id 423) | BIZNES-AZIYA MCHJ (33%, id 130) | \"SHIRIN SHAKAR BIZNES\" XK (25%, id 206) | \"SLAVA BIZNES UPACK\" MCHJ (25%, id 432)"
+ },
+ "25419": {
+  "odooId": 260,
+  "odooName": "P00260",
+  "syncedAt": "2026-12-18T11:21:05.775Z",
+  "ok": true
+ },
+ "25420": {
+  "odooId": 259,
+  "odooName": "P00259",
+  "syncedAt": "2026-12-18T11:21:05.155Z",
+  "ok": true
  }
 }
