@@ -1074,7 +1074,7 @@
   "ok": true
  },
  "25362": {
-  "syncedAt": "2026-12-18T12:16:06.465Z",
+  "syncedAt": "2026-12-18T12:21:07.550Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"OOO Kids Plate Distribution\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"KID`S PLATE DISTRIBUTION\" MCHJ (33%, id 291)"
  },
@@ -1091,12 +1091,12 @@
   "ok": true
  },
  "25373": {
-  "syncedAt": "2026-12-18T12:16:06.061Z",
+  "syncedAt": "2026-12-18T12:21:07.150Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Asqarov Dilmurod (Hisobdor shaxs)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25374": {
-  "syncedAt": "2026-12-18T12:16:05.661Z",
+  "syncedAt": "2026-12-18T12:21:06.752Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"Rasulbek Matrasulov (Hisobdor) Bozor\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
@@ -1137,17 +1137,17 @@
   "ok": true
  },
  "25405": {
-  "syncedAt": "2026-12-18T12:16:05.262Z",
+  "syncedAt": "2026-12-18T12:21:06.351Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25406": {
-  "syncedAt": "2026-12-18T12:16:04.863Z",
+  "syncedAt": "2026-12-18T12:21:05.953Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25408": {
-  "syncedAt": "2026-12-18T12:16:04.561Z",
+  "syncedAt": "2026-12-18T12:21:05.649Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"''FIRSTGROUP'' MCHJ (№ 81/5470-O от 09.01.2023г) (Jokey, TESS)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"FIRSTGROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT XORIJIY KORXONA (25%, id 229)"
  },
