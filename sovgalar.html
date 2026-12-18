@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Tiin Market — новогодние подарки</title>
+<meta name="description" content="Tiin Market — оптовый супермаркет в Ташкенте. Новогодние подарочные наборы для сотрудников, партнёров и клиентов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Layout: deep-green hero band running under the status bar, then a
+     stone-toned stack of info cards, a brass-accented call button, and a
+     quiet social row. One accent (brass) marks the one thing that matters:
+     the phone number. */
+  :root{
+    --bg:#f3f5f2;
+    --surface:#ffffff;
+    --ink:#171d1a;
+    --muted:#5b655f;
+    --line:#e3e8e3;
+    --brand:#0e4a37;
+    --brand-ink:#eef7f1;
+    --brass:#b9873a;
+    --brass-ink:#241a08;
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0f1512;
+      --surface:#161d19;
+      --ink:#eef2ef;
+      --muted:#93a097;
+      --line:#263129;
+      --brand:#153e30;
+      --brand-ink:#eef7f1;
+      --brass:#d6a455;
+      --brass-ink:#241a08;
+      color-scheme:dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0f1512;
+    --surface:#161d19;
+    --ink:#eef2ef;
+    --muted:#93a097;
+    --line:#263129;
+    --brand:#153e30;
+    --brand-ink:#eef7f1;
+    --brass:#d6a455;
+    --brass-ink:#241a08;
+    color-scheme:dark;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Inter",-apple-system,"Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,.eyebrow{font-family:"Sora","Inter",sans-serif}
+
+  .side{padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))}
+
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(120% 140% at 85% -10%, rgba(185,135,58,.35), transparent 55%),
+      linear-gradient(165deg, var(--brand), #092e22);
+    color:var(--brand-ink);
+    margin-top:calc(-1 * env(safe-area-inset-top,0px));
+    padding-top:calc(env(safe-area-inset-top,0px) + 44px);
+    padding-bottom:40px;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.14) 1px, transparent 1.4px);
+    background-size:22px 22px;
+    opacity:.5;
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;max-width:480px;margin:0 auto}
+  .mark{
+    display:inline-flex;align-items:center;gap:10px;
+    font-weight:700;font-size:15px;letter-spacing:.02em;
+  }
+  .mark .dot{
+    width:34px;height:34px;border-radius:50%;
+    background:var(--brass);color:var(--brass-ink);
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Sora",sans-serif;font-weight:800;font-size:16px;
+  }
+  .eyebrow{
+    margin:26px 0 8px;
+    font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+    color:rgba(238,247,241,.72);
+  }
+  h1{
+    margin:0;
+    font-size:30px;line-height:1.14;font-weight:700;
+    text-wrap:balance;
+    max-width:19ch;
+  }
+  .hero p{
+    margin:14px 0 0;
+    font-size:15.5px;line-height:1.55;
+    color:rgba(238,247,241,.82);
+    max-width:36ch;
+  }
+
+  main{max-width:480px;margin:0 auto;padding-bottom:48px}
+  .stack{display:flex;flex-direction:column;gap:14px;margin-top:-22px;position:relative}
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 1px 2px rgba(16,24,19,.04), 0 10px 24px -18px rgba(16,24,19,.25);
+  }
+  .card h2{margin:0 0 6px;font-size:17px;font-weight:700}
+  .card .lede{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .tag{
+    font-size:12.5px;font-weight:600;
+    padding:7px 12px;border-radius:999px;
+    background:color-mix(in srgb, var(--brand) 9%, transparent);
+    color:var(--brand);
+  }
+  :root[data-theme="dark"] .tag{background:color-mix(in srgb, var(--brass) 16%, transparent);color:var(--brass)}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .tag{background:color-mix(in srgb, var(--brass) 16%, transparent);color:var(--brass)} }
+
+  .stat-card{display:flex;gap:0}
+  .stat{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+  .stat + .stat{padding-left:16px;margin-left:16px;border-left:1px solid var(--line)}
+  .stat-num{font-family:"Sora",sans-serif;font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+  .stat-label{font-size:13px;color:var(--muted);line-height:1.4}
+
+  .rows{display:flex;flex-direction:column;gap:16px}
+  .row{display:flex;gap:13px;align-items:flex-start;min-width:0}
+  .row + .row{padding-top:16px;border-top:1px solid var(--line)}
+  .icon{
+    flex:0 0 38px;width:38px;height:38px;border-radius:11px;
+    background:color-mix(in srgb, var(--brand) 10%, transparent);
+    display:flex;align-items:center;justify-content:center;
+  }
+  :root[data-theme="dark"] .icon, @media (prefers-color-scheme: dark){ .icon{ background:color-mix(in srgb, var(--brass) 16%, transparent) } }
+  .icon svg{width:18px;height:18px;stroke:var(--brand)}
+  :root[data-theme="dark"] .icon svg{stroke:var(--brass)}
+  .row-text{min-width:0}
+  .row-label{font-weight:600;font-size:14.5px;margin:0 0 2px}
+  .row-value{margin:0;color:var(--muted);font-size:14.5px;line-height:1.5}
+
+  .cta{
+    display:block;
+    text-decoration:none;
+    background:linear-gradient(165deg, var(--brass), #9a712e);
+    color:var(--brass-ink);
+    border-radius:18px;
+    padding:18px 20px;
+    text-align:center;
+    box-shadow:0 14px 28px -16px rgba(185,135,58,.65);
+  }
+  .cta .label{display:block;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+  .cta .num{display:block;margin-top:3px;font-family:"Sora",sans-serif;font-size:22px;font-weight:700;letter-spacing:.01em}
+
+  .social{display:flex;gap:10px}
+  .social a{
+    flex:1;display:flex;align-items:center;justify-content:center;gap:9px;
+    text-decoration:none;color:var(--ink);
+    background:var(--surface);border:1px solid var(--line);border-radius:14px;
+    padding:14px 10px;font-size:14.5px;font-weight:600;min-width:0;
+  }
+  .social svg{width:18px;height:18px;flex:0 0 auto}
+
+  footer{margin-top:22px;text-align:center;color:var(--muted);font-size:12.5px}
+
+  @media (prefers-reduced-motion:no-preference){
+    .stack .card, .cta, .social{animation:rise .5s ease both}
+    .stack .card:nth-child(2){animation-delay:.05s}
+    .cta{animation-delay:.1s}
+    .social{animation-delay:.15s}
+    @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero side">
+  <div class="hero-inner">
+    <span class="mark"><span class="dot">T</span>Tiin Market</span>
+    <div class="eyebrow">Оптовый супермаркет · Ташкент</div>
+    <h1>Новогодние подарки оптом для вашей компании</h1>
+    <p>Сладкие наборы, корзины и подарочные комплекты — соберём под ваш бюджет и количество сотрудников.</p>
+  </div>
+</div>
+
+<main class="side">
+  <div class="stack">
+
+    <div class="card">
+      <h2>Что входит в наборы</h2>
+      <p class="lede">Сладости и кондитерские изделия, продукты питания, бытовая химия и косметика — более 10 000 наименований по оптовым ценам. Соберём набор под любой бюджет: от простого сладкого пакета до премиальной корзины.</p>
+      <div class="tags">
+        <span class="tag">Сладости</span>
+        <span class="tag">Продукты питания</span>
+        <span class="tag">Бытовая химия</span>
+        <span class="tag">Корзины на заказ</span>
+      </div>
+    </div>
+
+    <div class="card stat-card">
+      <div class="stat">
+        <span class="stat-num">10 000+</span>
+        <span class="stat-label">товаров в наличии</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">5,0</span>
+        <span class="stat-label">рейтинг, 2300+ отзывов</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Как мы работаем</h2>
+      <p class="lede">Оставьте заявку по телефону — подберём состав набора и посчитаем стоимость в тот же день.</p>
+    </div>
+
+    <div class="card">
+      <div class="rows">
+        <div class="row">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></div>
+          <div class="row-text">
+            <p class="row-label">Режим работы</p>
+            <p class="row-value">Ежедневно, 08:00 — 01:00</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></div>
+          <div class="row-text">
+            <p class="row-label">Адрес</p>
+            <p class="row-value">Ташкент, Мирзо-Улугбекский район,<br>Сайрам 5-й проезд, 92</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="7" width="13" height="9"/><path d="M14.5 10h4l3.5 3.2V16h-7.5"/><circle cx="6" cy="18" r="1.7"/><circle cx="17.5" cy="18" r="1.7"/></svg></div>
+          <div class="row-text">
+            <p class="row-label">Доставка</p>
+            <p class="row-value">Доступна доставка по городу</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a class="cta" href="tel:+998779239562">
+      <span class="label">Позвонить сейчас</span>
+      <span class="num">77 923 95 62</span>
+    </a>
+
+    <div class="social">
+      <a href="https://t.me/tiinmarket2020" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.5 2.8 11.8c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.8.8.4 0 .6-.2.9-.5l2.1-2 4.4 3.2c.8.5 1.4.2 1.6-.7l2.9-13.7c.3-1.2-.4-1.7-1.4-1.3Zm-3.8 3-7.9 7.2-.3 3.1-1.5-4.7 9.1-5.7c.4-.3.8-.1.6.4Z"/></svg>
+        Telegram
+      </a>
+      <a href="https://www.instagram.com/tiinmarket/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+        Instagram
+      </a>
+    </div>
+
+    <footer>Tiin Market · Ташкент · © 2026</footer>
+  </div>
+</main>
+
+</body>
+</html>

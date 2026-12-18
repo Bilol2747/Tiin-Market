@@ -1,0 +1,1166 @@
+{
+ "24748": {
+  "syncedAt": "2026-12-10T06:47:21.655Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Turkish socks(носки) ASAD-EZOZ-MUMTOZ (OMAD PLAST) HOT PACK (Пластиковые посуды)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24752": {
+  "syncedAt": "2026-12-10T08:25:37.431Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"(MCHJ TAMMU GROUP Кофе PappaRich)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24755": {
+  "odooId": 108,
+  "odooName": "P00108",
+  "syncedAt": "2026-12-10T06:28:38.973Z",
+  "ok": true
+ },
+ "24765": {
+  "odooId": 113,
+  "odooName": "P00113",
+  "syncedAt": "2026-12-10T06:47:21.247Z",
+  "ok": true
+ },
+ "24766": {
+  "odooId": 107,
+  "odooName": "P00107",
+  "syncedAt": "2026-12-10T06:28:33.679Z",
+  "ok": true
+ },
+ "24769": {
+  "odooId": 106,
+  "odooName": "P00106",
+  "syncedAt": "2026-12-10T06:28:32.797Z",
+  "ok": true
+ },
+ "24771": {
+  "odooId": 105,
+  "odooName": "P00105",
+  "syncedAt": "2026-12-10T06:28:28.923Z",
+  "ok": true
+ },
+ "24772": {
+  "odooId": 104,
+  "odooName": "P00104",
+  "syncedAt": "2026-12-10T06:28:25.799Z",
+  "ok": true
+ },
+ "24773": {
+  "odooId": 103,
+  "odooName": "P00103",
+  "syncedAt": "2026-12-10T06:28:23.935Z",
+  "ok": true
+ },
+ "24778": {
+  "odooId": 112,
+  "odooName": "P00112",
+  "syncedAt": "2026-12-10T06:47:20.002Z",
+  "ok": true
+ },
+ "24781": {
+  "odooId": 118,
+  "odooName": "P00118",
+  "syncedAt": "2026-12-10T09:55:51.215Z",
+  "ok": true
+ },
+ "24787": {
+  "odooId": 102,
+  "odooName": "P00102",
+  "syncedAt": "2026-12-10T06:28:18.304Z",
+  "ok": true
+ },
+ "24788": {
+  "odooId": 101,
+  "odooName": "P00101",
+  "syncedAt": "2026-12-10T06:28:16.844Z",
+  "ok": true
+ },
+ "24789": {
+  "syncedAt": "2026-12-10T11:21:17.733Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"ООО «TAM FOOD LIMITED» (Ona Маргарин. Pinar Молочные Изделия)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"ANGLESEY FOOD\" MCHJ XK (33%, id 387) | \"CITY - FOOD\" MCHJ (33%, id 55) | \"EXIM FOOD-TRADE\" MCHJ (33%, id 296) | \"M-R EXCLUSIVE FOODS\" MCHJ (33%, id 197) | Agro Food (33%, id 166)"
+ },
+ "24790": {
+  "odooId": 100,
+  "odooName": "P00100",
+  "syncedAt": "2026-12-10T06:28:10.420Z",
+  "ok": true
+ },
+ "24791": {
+  "odooId": 99,
+  "odooName": "P00099",
+  "syncedAt": "2026-12-10T06:28:07.997Z",
+  "ok": true
+ },
+ "24803": {
+  "odooId": 98,
+  "odooName": "P00098",
+  "syncedAt": "2026-12-10T06:27:30.038Z",
+  "ok": true
+ },
+ "24804": {
+  "odooId": 97,
+  "odooName": "P00097",
+  "syncedAt": "2026-12-10T06:27:26.414Z",
+  "ok": true
+ },
+ "24805": {
+  "odooId": 96,
+  "odooName": "P00096",
+  "syncedAt": "2026-12-10T06:27:10.643Z",
+  "ok": true
+ },
+ "24808": {
+  "odooId": 95,
+  "odooName": "P00095",
+  "syncedAt": "2026-12-10T06:27:06.388Z",
+  "ok": true
+ },
+ "24812": {
+  "odooId": 94,
+  "odooName": "P00094",
+  "syncedAt": "2026-12-10T06:26:57.846Z",
+  "ok": true
+ },
+ "24813": {
+  "odooId": 93,
+  "odooName": "P00093",
+  "syncedAt": "2026-12-10T06:26:56.176Z",
+  "ok": true
+ },
+ "24814": {
+  "odooId": 92,
+  "odooName": "P00092",
+  "syncedAt": "2026-12-10T06:26:52.117Z",
+  "ok": true
+ },
+ "24815": {
+  "odooId": 111,
+  "odooName": "P00111",
+  "syncedAt": "2026-12-10T06:47:16.444Z",
+  "ok": true
+ },
+ "24816": {
+  "odooId": 91,
+  "odooName": "P00091",
+  "syncedAt": "2026-12-10T06:26:48.319Z",
+  "ok": true
+ },
+ "24817": {
+  "odooId": 90,
+  "odooName": "P00090",
+  "syncedAt": "2026-12-10T06:26:43.447Z",
+  "ok": true
+ },
+ "24818": {
+  "odooId": 110,
+  "odooName": "P00110",
+  "syncedAt": "2026-12-10T06:47:13.653Z",
+  "ok": true
+ },
+ "24821": {
+  "syncedAt": "2026-12-11T06:25:44.216Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"AIRPRODSNAB(Elena mayonez ketchup)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24822": {
+  "odooId": 89,
+  "odooName": "P00089",
+  "syncedAt": "2026-12-10T06:26:37.177Z",
+  "ok": true
+ },
+ "24834": {
+  "odooId": 87,
+  "odooName": "P00087",
+  "syncedAt": "2026-12-10T06:24:13.144Z",
+  "ok": true,
+  "note": "qolda sinov uchun ko-chirilgan"
+ },
+ "24835": {
+  "odooId": 109,
+  "odooName": "P00109",
+  "syncedAt": "2026-12-10T06:47:12.227Z",
+  "ok": true
+ },
+ "24836": {
+  "odooId": 88,
+  "odooName": "P00088",
+  "syncedAt": "2026-12-10T06:26:31.965Z",
+  "ok": true
+ },
+ "24841": {
+  "odooId": 114,
+  "odooName": "P00114",
+  "syncedAt": "2026-12-10T07:39:00.550Z",
+  "ok": true
+ },
+ "24850": {
+  "odooId": 115,
+  "odooName": "P00115",
+  "syncedAt": "2026-12-10T07:50:52.562Z",
+  "ok": true
+ },
+ "24858": {
+  "syncedAt": "2026-12-11T10:05:52.358Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"''INCREASE GROUP'' XK (Кофе Kimbo)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24860": {
+  "odooId": 116,
+  "odooName": "P00116",
+  "syncedAt": "2026-12-10T09:15:59.390Z",
+  "ok": true
+ },
+ "24863": {
+  "odooId": 117,
+  "odooName": "P00117",
+  "syncedAt": "2026-12-10T09:25:49.361Z",
+  "ok": true
+ },
+ "24865": {
+  "syncedAt": "2026-12-11T10:45:52.912Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"GREAT DISTRBUTION (UzRis ООО GULISTON AGRO)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24866": {
+  "syncedAt": "2026-12-11T10:55:41.442Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"ООО ''Tiger Trade Group'' Alisher (tuz)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24867": {
+  "syncedAt": "2026-12-11T10:55:41.043Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"HALVACHI MCHJ (Xolva)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24868": {
+  "syncedAt": "2026-12-11T11:01:08.866Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"\"BOOMERANG TRADING INTERNATIONAL\" MCHJ\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"INTERNATIONAL PAPER\" MCHJ (33%, id 293) | \"UZBEK LEASING INTERNATIONAL A.O.\" AJ (25%, id 123) | BABY PRO INTERNATIONAL MCHJ (25%, id 358) | LABORATOIRE INNOTECH INTERNATIONAL (25%, id 84) | \"INTERNATIONAL AGRO MAX FOOD\" MCHJ (20%, id 392)"
+ },
+ "24872": {
+  "syncedAt": "2026-12-11T11:30:56.453Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Chp Timofeev S.M. (Myod) Zolotoy sad\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24873": {
+  "syncedAt": "2026-12-11T11:30:56.053Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Zulya baraka biznes (marinad)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24889": {
+  "odooId": 119,
+  "odooName": "P00119",
+  "syncedAt": "2026-12-10T11:35:47.917Z",
+  "ok": true
+ },
+ "24891": {
+  "syncedAt": "2026-12-12T05:31:07.592Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"''SBM FOOD CHAIN'' MCHJ (ТМ Село Зеленое) Молочка\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"YUKOS FOOD SUPPLY CHAIN\" MCHJ (33%, id 74)"
+ },
+ "24899": {
+  "syncedAt": "2026-12-12T06:25:37.126Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"''SBM FOOD CHAIN'' MCHJ (ТМ Село Зеленое) Молочка\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"YUKOS FOOD SUPPLY CHAIN\" MCHJ (33%, id 74)"
+ },
+ "24900": {
+  "odooId": 120,
+  "odooName": "P00120",
+  "syncedAt": "2026-12-11T04:31:09.114Z",
+  "ok": true
+ },
+ "24901": {
+  "odooId": 121,
+  "odooName": "P00121",
+  "syncedAt": "2026-12-11T04:35:52.203Z",
+  "ok": true
+ },
+ "24912": {
+  "syncedAt": "2026-12-12T09:20:50.183Z",
+  "ok": false,
+  "reason": "Hech bir tovar Odoo mahsulotiga moslanmadi."
+ },
+ "24916": {
+  "syncedAt": "2026-12-12T10:10:51.872Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"OOO ''PROFIT EXPERT'' Kosmetika ot Svobodi(lichnaya gigiyena)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24917": {
+  "syncedAt": "2026-12-12T10:10:51.472Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"OOO ''PROFIT EXPERT'' Kosmetika ot Svobodi(lichnaya gigiyena)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "24919": {
+  "syncedAt": "2026-12-12T10:40:43.593Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"ENM INFIN Mas''uliyati cheklangan jamiyat (Bulut)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"ENM INFIN\" MCHJ (50%, id 402) | \"FB DISTRIBUTORS GROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT (40%, id 273) | \"SAPHIR GROUP\" MAS`ULIYATI CHEKLANGAN JAMIYAT (40%, id 158) | \"AKTASH WATER\" MAS'ULIYATI CHEKLANGAN JAMIYAT (33%, id 151) | \"AURUM IMPERIUM\" MAS'ULIYATI CHEKLANGAN JAMIYAT (33%, id 307)"
+ },
+ "24925": {
+  "odooId": 123,
+  "odooName": "P00123",
+  "syncedAt": "2026-12-11T06:55:39.145Z",
+  "ok": true
+ },
+ "24947": {
+  "odooId": 126,
+  "odooName": "P00126",
+  "syncedAt": "2026-12-11T09:20:49.109Z",
+  "ok": true
+ },
+ "24948": {
+  "odooId": 125,
+  "odooName": "P00125",
+  "syncedAt": "2026-12-11T09:20:48.062Z",
+  "ok": true
+ },
+ "24952": {
+  "odooId": 127,
+  "odooName": "P00127",
+  "syncedAt": "2026-12-11T09:50:49.396Z",
+  "ok": true
+ },
+ "24954": {
+  "odooId": 128,
+  "odooName": "P00128",
+  "syncedAt": "2026-12-11T10:01:08.643Z",
+  "ok": true
+ },
+ "24988": {
+  "odooId": 129,
+  "odooName": "P00129",
+  "syncedAt": "2026-12-12T04:25:58.831Z",
+  "ok": true
+ },
+ "24989": {
+  "odooId": 130,
+  "odooName": "P00130",
+  "syncedAt": "2026-12-12T04:55:54.169Z",
+  "ok": true
+ },
+ "25016": {
+  "odooId": 133,
+  "odooName": "P00133",
+  "syncedAt": "2026-12-12T10:20:53.678Z",
+  "ok": true
+ },
+ "25019": {
+  "odooId": 135,
+  "odooName": "P00135",
+  "syncedAt": "2026-12-12T10:55:39.913Z",
+  "ok": true
+ },
+ "25020": {
+  "odooId": 134,
+  "odooName": "P00134",
+  "syncedAt": "2026-12-12T10:55:37.998Z",
+  "ok": true
+ },
+ "25048": {
+  "odooId": 138,
+  "odooName": "P00138",
+  "syncedAt": "2026-12-14T04:41:13.699Z",
+  "ok": true
+ },
+ "25053": {
+  "odooId": 139,
+  "odooName": "P00139",
+  "syncedAt": "2026-12-14T05:31:14.758Z",
+  "ok": true
+ },
+ "25061": {
+  "odooId": 140,
+  "odooName": "P00140",
+  "syncedAt": "2026-12-14T06:05:52.888Z",
+  "ok": true
+ },
+ "25064": {
+  "odooId": 141,
+  "odooName": "P00141",
+  "syncedAt": "2026-12-14T06:41:00.459Z",
+  "ok": true
+ },
+ "25077": {
+  "odooId": 142,
+  "odooName": "P00142",
+  "syncedAt": "2026-12-14T08:16:01.201Z",
+  "ok": true
+ },
+ "25078": {
+  "syncedAt": "2026-12-15T12:15:54.621Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"OIL EXPO GROOP договор №77 от 02.11.2021 ( Milter-''LEGENDARY-KON'' MCHJ )\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25080": {
+  "syncedAt": "2026-12-15T12:50:55.925Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Gulomov (vafli qatlamari)(G‘ULOMOV FAZLIDDIN FAXRIDDIN O‘G‘LI)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25081": {
+  "odooId": 143,
+  "odooName": "P00143",
+  "syncedAt": "2026-12-14T09:25:52.430Z",
+  "ok": true
+ },
+ "25098": {
+  "odooId": 146,
+  "odooName": "P00146",
+  "syncedAt": "2026-12-14T14:16:02.830Z",
+  "ok": true
+ },
+ "25099": {
+  "syncedAt": "2026-12-16T04:16:10.841Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"''MARCAS PARAGUAS'' MCHJ №1460 от 20.07.2024 (Colgate)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25100": {
+  "odooId": 145,
+  "odooName": "P00145",
+  "syncedAt": "2026-12-14T14:16:01.214Z",
+  "ok": true
+ },
+ "25101": {
+  "odooId": 144,
+  "odooName": "P00144",
+  "syncedAt": "2026-12-14T14:15:59.318Z",
+  "ok": true
+ },
+ "25107": {
+  "syncedAt": "2026-12-16T06:31:03.374Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"''MARCAS PARAGUAS'' MCHJ №1460 от 20.07.2024 (Colgate)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25128": {
+  "syncedAt": "2026-12-16T08:01:14.888Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"MASELKO NEW RETAIL MCHJ №591 от 21.01.2026\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25130": {
+  "odooId": 147,
+  "odooName": "P00147",
+  "syncedAt": "2026-12-15T06:10:55.899Z",
+  "ok": true
+ },
+ "25133": {
+  "syncedAt": "2026-12-16T08:10:57.104Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"ООО ''AUTO LEGEND OIL'' AROMA Освежитель\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"AUTO LEGEND OIL\" MAS'ULIYATI CHEKLANGAN JAMIYAT (43%, id 256) | \"LEGENDARY-KON\" MCHJ (0%, id 380)"
+ },
+ "25135": {
+  "odooId": 150,
+  "odooName": "P00150",
+  "syncedAt": "2026-12-15T07:30:56.100Z",
+  "ok": true
+ },
+ "25137": {
+  "odooId": 151,
+  "odooName": "P00151",
+  "syncedAt": "2026-12-15T07:55:50.449Z",
+  "ok": true
+ },
+ "25150": {
+  "odooId": 162,
+  "odooName": "P00162",
+  "syncedAt": "2026-12-16T04:50:57.205Z",
+  "ok": true
+ },
+ "25152": {
+  "odooId": 152,
+  "odooName": "P00152",
+  "syncedAt": "2026-12-15T10:31:03.501Z",
+  "ok": true
+ },
+ "25168": {
+  "syncedAt": "2026-12-16T12:15:57.210Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Diplomat Group (mayka trusik)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25169": {
+  "syncedAt": "2026-12-16T12:15:57.012Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"''MUHARRAM TRADING'' MCHJ (Semechki ) MEGA SNACK\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"GOLD SNACK TRADE\" MCHJ (25%, id 348)"
+ },
+ "25176": {
+  "odooId": 155,
+  "odooName": "P00155",
+  "syncedAt": "2026-12-15T12:20:55.947Z",
+  "ok": true
+ },
+ "25177": {
+  "odooId": 154,
+  "odooName": "P00154",
+  "syncedAt": "2026-12-15T12:20:54.997Z",
+  "ok": true
+ },
+ "25178": {
+  "syncedAt": "2026-12-16T14:05:54.332Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"LILLYKAY GLOBAL MCHJ \t \"HOME DAILY\" MCHJ\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"GLORIYA GLOBAL\" MCHJ (20%, id 267) | \"INFINITY GLOBAL\" MCHJ (20%, id 370) | \"SMART GLOBAL DISTRIBUTION\" MCHJ (20%, id 86) | \"UNIDAILY-GLOBAL\" MCHJ (20%, id 260) | UPTRADE GLOBAL (20%, id 148)"
+ },
+ "25180": {
+  "odooId": 161,
+  "odooName": "P00161",
+  "syncedAt": "2026-12-16T04:50:54.510Z",
+  "ok": true
+ },
+ "25188": {
+  "odooId": 221,
+  "odooName": "P00221",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25189": {
+  "odooId": 230,
+  "odooName": "P00230",
+  "syncedAt": "2026-12-17T06:36:03.138Z",
+  "ok": true
+ },
+ "25190": {
+  "odooId": 229,
+  "odooName": "P00229",
+  "syncedAt": "2026-12-17T06:35:58.867Z",
+  "ok": true
+ },
+ "25191": {
+  "odooId": 228,
+  "odooName": "P00228",
+  "syncedAt": "2026-12-17T06:35:58.033Z",
+  "ok": true
+ },
+ "25193": {
+  "odooId": 217,
+  "odooName": "P00217",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25196": {
+  "odooId": 160,
+  "odooName": "P00160",
+  "syncedAt": "2026-12-16T04:31:26.822Z",
+  "ok": true
+ },
+ "25197": {
+  "odooId": 159,
+  "odooName": "P00159",
+  "syncedAt": "2026-12-16T04:31:25.610Z",
+  "ok": true
+ },
+ "25198": {
+  "odooId": 158,
+  "odooName": "P00158",
+  "syncedAt": "2026-12-16T04:31:23.842Z",
+  "ok": true
+ },
+ "25199": {
+  "odooId": 157,
+  "odooName": "P00157",
+  "syncedAt": "2026-12-16T04:31:22.305Z",
+  "ok": true
+ },
+ "25200": {
+  "odooId": 156,
+  "odooName": "P00156",
+  "syncedAt": "2026-12-16T04:31:21.448Z",
+  "ok": true
+ },
+ "25201": {
+  "odooId": 164,
+  "odooName": "P00164",
+  "syncedAt": "2026-12-16T05:16:00.386Z",
+  "ok": true
+ },
+ "25202": {
+  "odooId": 163,
+  "odooName": "P00163",
+  "syncedAt": "2026-12-16T05:15:55.334Z",
+  "ok": true
+ },
+ "25203": {
+  "odooId": 165,
+  "odooName": "P00165",
+  "syncedAt": "2026-12-16T05:45:56.218Z",
+  "ok": true
+ },
+ "25204": {
+  "syncedAt": "2026-12-17T08:40:55.609Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"OOO ''PROFIT EXPERT'' Kosmetika ot Svobodi(lichnaya gigiyena)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25205": {
+  "odooId": 216,
+  "odooName": "P00216",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25206": {
+  "odooId": 215,
+  "odooName": "P00215",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25207": {
+  "odooId": 214,
+  "odooName": "P00214",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25209": {
+  "odooId": 166,
+  "odooName": "P00166",
+  "syncedAt": "2026-12-16T06:45:48.284Z",
+  "ok": true
+ },
+ "25210": {
+  "odooId": 213,
+  "odooName": "P00213",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25211": {
+  "odooId": 212,
+  "odooName": "P00212",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25215": {
+  "odooId": 168,
+  "odooName": "P00168",
+  "syncedAt": "2026-12-16T07:15:51.445Z",
+  "ok": true
+ },
+ "25216": {
+  "odooId": 167,
+  "odooName": "P00167",
+  "syncedAt": "2026-12-16T07:15:50.242Z",
+  "ok": true
+ },
+ "25217": {
+  "odooId": 211,
+  "odooName": "P00211",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25219": {
+  "odooId": 210,
+  "odooName": "P00210",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25221": {
+  "odooId": 209,
+  "odooName": "P00209",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25222": {
+  "odooId": 208,
+  "odooName": "P00208",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25223": {
+  "odooId": 207,
+  "odooName": "P00207",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25225": {
+  "odooId": 206,
+  "odooName": "P00206",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25229": {
+  "odooId": 205,
+  "odooName": "P00205",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25230": {
+  "odooId": 204,
+  "odooName": "P00204",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25231": {
+  "odooId": 203,
+  "odooName": "P00203",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25232": {
+  "odooId": 202,
+  "odooName": "P00202",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25233": {
+  "odooId": 201,
+  "odooName": "P00201",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25234": {
+  "odooId": 200,
+  "odooName": "P00200",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25235": {
+  "odooId": 199,
+  "odooName": "P00199",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25237": {
+  "odooId": 198,
+  "odooName": "P00198",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25239": {
+  "odooId": 197,
+  "odooName": "P00197",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25240": {
+  "odooId": 196,
+  "odooName": "P00196",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25241": {
+  "odooId": 195,
+  "odooName": "P00195",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25242": {
+  "odooId": 194,
+  "odooName": "P00194",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25243": {
+  "syncedAt": "2026-12-17T11:51:07.685Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"Inter Food Alliance(iberica maestro kikkoman) \"EURO IMPEX PRODUCT\" MCHJ\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"AGRO-ALLIANCE-FOOD\" MCHJ (29%, id 317) | \"ALLIANCE DIAMOND GROUP\" MCHJ (14%, id 356) | \"BI PRIME PRODUCT\" MCHJ (14%, id 261) | \"ZAMIN ALLIANCE MAX\" MCHJ XK (13%, id 76) | \"ASY WORLD PRODUCT\" MCHJ XK (13%, id 127)"
+ },
+ "25244": {
+  "syncedAt": "2026-12-17T12:01:38.247Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"\"UNIFOODIMEX\" MCHJ (lorado monini)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25245": {
+  "odooId": 193,
+  "odooName": "P00193",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25246": {
+  "odooId": 192,
+  "odooName": "P00192",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25247": {
+  "odooId": 169,
+  "odooName": "P00169",
+  "syncedAt": "2026-12-16T09:31:23.227Z",
+  "ok": true
+ },
+ "25248": {
+  "odooId": 227,
+  "odooName": "P00227",
+  "syncedAt": "2026-12-17T06:35:55.389Z",
+  "ok": true
+ },
+ "25251": {
+  "odooId": 190,
+  "odooName": "P00190",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25252": {
+  "odooId": 226,
+  "odooName": "P00226",
+  "syncedAt": "2026-12-17T06:35:52.632Z",
+  "ok": true
+ },
+ "25253": {
+  "odooId": 188,
+  "odooName": "P00188",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25254": {
+  "odooId": 187,
+  "odooName": "P00187",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25256": {
+  "odooId": 186,
+  "odooName": "P00186",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25257": {
+  "odooId": 170,
+  "odooName": "P00170",
+  "syncedAt": "2026-12-16T10:51:02.122Z",
+  "ok": true
+ },
+ "25258": {
+  "odooId": 225,
+  "odooName": "P00225",
+  "syncedAt": "2026-12-17T06:35:51.197Z",
+  "ok": true
+ },
+ "25259": {
+  "odooId": 171,
+  "odooName": "P00171",
+  "syncedAt": "2026-12-16T11:25:52.344Z",
+  "ok": true
+ },
+ "25260": {
+  "syncedAt": "2026-12-18T04:51:02.450Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"OOO ''PROFIT EXPERT'' Kosmetika ot Svobodi(lichnaya gigiyena)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25261": {
+  "syncedAt": "2026-12-18T04:51:02.051Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"OOO ''PROFIT EXPERT'' Kosmetika ot Svobodi(lichnaya gigiyena)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25264": {
+  "odooId": 184,
+  "odooName": "P00184",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25265": {
+  "odooId": 183,
+  "odooName": "P00183",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25266": {
+  "odooId": 182,
+  "odooName": "P00182",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25267": {
+  "odooId": 181,
+  "odooName": "P00181",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25268": {
+  "odooId": 180,
+  "odooName": "P00180",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25269": {
+  "odooId": 179,
+  "odooName": "P00179",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25270": {
+  "odooId": 178,
+  "odooName": "P00178",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25272": {
+  "syncedAt": "2026-12-18T07:21:07.761Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Kreker Belogorie (Pechenie) ( SUPREME SWEETS )(Filial: OOO Moskovskiy)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25274": {
+  "odooId": 224,
+  "odooName": "P00224",
+  "syncedAt": "2026-12-17T06:35:47.272Z",
+  "ok": true
+ },
+ "25275": {
+  "odooId": 176,
+  "odooName": "P00176",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25276": {
+  "syncedAt": "2026-12-17T06:45:53.565Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"FB DISTRIBUTORS GROUP MCHJ (Domestos Dove Cif)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"FB DISTRIBUTORS GROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT (33%, id 273) | \"DELCAS DISTRIBUTOR\" MAS'ULIYATI CHEKLANGAN JAMIYAT (25%, id 396)"
+ },
+ "25277": {
+  "odooId": 175,
+  "odooName": "P00175",
+  "syncedAt": "2026-12-17T06:31:00.000Z",
+  "ok": true
+ },
+ "25279": {
+  "odooId": 223,
+  "odooName": "P00223",
+  "syncedAt": "2026-12-17T06:35:44.789Z",
+  "ok": true
+ },
+ "25280": {
+  "odooId": 222,
+  "odooName": "P00222",
+  "syncedAt": "2026-12-17T06:35:44.035Z",
+  "ok": true
+ },
+ "25281": {
+  "odooId": 172,
+  "odooName": "P00172",
+  "syncedAt": "2026-12-17T05:25:48.676Z",
+  "ok": true
+ },
+ "25282": {
+  "syncedAt": "2026-12-18T07:51:00.123Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Bavi Store (Vileda)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25283": {
+  "syncedAt": "2026-12-17T06:40:52.474Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"VELTRIX DISTRIBUTION MCHJ\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25284": {
+  "syncedAt": "2026-12-17T14:06:06.991Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Asqarov Dilmurod (Hisobdor shaxs)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25285": {
+  "syncedAt": "2026-12-17T14:11:21.651Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Rasulbek Matrasulov (Hisobdor) Bozor\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25290": {
+  "syncedAt": "2026-12-18T09:01:17.328Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"NDT distribution (18+ montella ice tea)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"NDT DISTRIBUTION\" MCHJ (100%, id 56) | NDT distribution (18+ montella ice tea) (100%, id 382)"
+ },
+ "25292": {
+  "odooId": 231,
+  "odooName": "P00231",
+  "syncedAt": "2026-12-17T07:20:51.278Z",
+  "ok": true
+ },
+ "25294": {
+  "odooId": 232,
+  "odooName": "P00232",
+  "syncedAt": "2026-12-17T07:35:45.776Z",
+  "ok": true
+ },
+ "25295": {
+  "syncedAt": "2026-12-17T07:45:56.498Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"ООО ИП Pladis Confectionery (Ulker)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25296": {
+  "odooId": 233,
+  "odooName": "P00233",
+  "syncedAt": "2026-12-17T07:40:58.209Z",
+  "ok": true
+ },
+ "25297": {
+  "odooId": 234,
+  "odooName": "P00234",
+  "syncedAt": "2026-12-17T08:15:59.239Z",
+  "ok": true
+ },
+ "25301": {
+  "syncedAt": "2026-12-17T08:40:51.976Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"ILYOS DUMPLING YTT ERGASHEV (Ilyos Chuchvara)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25302": {
+  "odooId": 236,
+  "odooName": "P00236",
+  "syncedAt": "2026-12-17T08:46:10.066Z",
+  "ok": true
+ },
+ "25303": {
+  "odooId": 235,
+  "odooName": "P00235",
+  "syncedAt": "2026-12-17T08:46:06.368Z",
+  "ok": true
+ },
+ "25313": {
+  "syncedAt": "2026-12-18T10:31:09.013Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"PEAKWAY (Скотч)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25314": {
+  "syncedAt": "2026-12-18T10:31:08.832Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"PEAKWAY (Скотч)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25317": {
+  "odooId": 237,
+  "odooName": "P00237",
+  "syncedAt": "2026-12-17T09:40:55.880Z",
+  "ok": true
+ },
+ "25319": {
+  "syncedAt": "2026-12-18T10:31:08.616Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"B.H.T (pappy pampers freestyle)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25320": {
+  "odooId": 238,
+  "odooName": "P00238",
+  "syncedAt": "2026-12-17T09:55:44.769Z",
+  "ok": true
+ },
+ "25327": {
+  "odooId": 246,
+  "odooName": "P00246",
+  "syncedAt": "2026-12-18T01:11:11.623Z",
+  "ok": true
+ },
+ "25328": {
+  "odooId": 240,
+  "odooName": "P00240",
+  "syncedAt": "2026-12-17T10:55:50.590Z",
+  "ok": true
+ },
+ "25329": {
+  "odooId": 239,
+  "odooName": "P00239",
+  "syncedAt": "2026-12-17T10:55:49.777Z",
+  "ok": true
+ },
+ "25337": {
+  "odooId": 241,
+  "odooName": "P00241",
+  "syncedAt": "2026-12-17T11:31:24.572Z",
+  "ok": true
+ },
+ "25343": {
+  "odooId": 242,
+  "odooName": "P00242",
+  "syncedAt": "2026-12-17T12:01:34.638Z",
+  "ok": true
+ },
+ "25344": {
+  "odooId": 243,
+  "odooName": "P00243",
+  "syncedAt": "2026-12-17T12:15:56.933Z",
+  "ok": true
+ },
+ "25349": {
+  "odooId": 244,
+  "odooName": "P00244",
+  "syncedAt": "2026-12-17T13:01:37.740Z",
+  "ok": true
+ },
+ "25350": {
+  "odooId": 245,
+  "odooName": "P00245",
+  "syncedAt": "2026-12-17T14:16:08.657Z",
+  "ok": true
+ },
+ "25361": {
+  "odooId": 247,
+  "odooName": "P00247",
+  "syncedAt": "2026-12-18T05:06:17.974Z",
+  "ok": true
+ },
+ "25362": {
+  "syncedAt": "2026-12-18T10:31:08.615Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"OOO Kids Plate Distribution\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"KID`S PLATE DISTRIBUTION\" MCHJ (33%, id 291)"
+ },
+ "25368": {
+  "odooId": 249,
+  "odooName": "P00249",
+  "syncedAt": "2026-12-18T07:11:05.443Z",
+  "ok": true
+ },
+ "25371": {
+  "odooId": 248,
+  "odooName": "P00248",
+  "syncedAt": "2026-12-18T07:11:03.008Z",
+  "ok": true
+ },
+ "25373": {
+  "syncedAt": "2026-12-18T10:31:08.208Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Asqarov Dilmurod (Hisobdor shaxs)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25374": {
+  "syncedAt": "2026-12-18T10:31:07.812Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"Rasulbek Matrasulov (Hisobdor) Bozor\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25384": {
+  "odooId": 251,
+  "odooName": "P00251",
+  "syncedAt": "2026-12-18T09:25:44.117Z",
+  "ok": true
+ },
+ "25389": {
+  "odooId": 250,
+  "odooName": "P00250",
+  "syncedAt": "2026-12-18T09:16:07.979Z",
+  "ok": true
+ },
+ "25401": {
+  "odooId": 252,
+  "odooName": "P00252",
+  "syncedAt": "2026-12-18T09:35:51.215Z",
+  "ok": true
+ },
+ "25402": {
+  "odooId": 255,
+  "odooName": "P00255",
+  "syncedAt": "2026-12-18T09:41:02.072Z",
+  "ok": true
+ },
+ "25403": {
+  "odooId": 254,
+  "odooName": "P00254",
+  "syncedAt": "2026-12-18T09:41:01.070Z",
+  "ok": true
+ },
+ "25404": {
+  "odooId": 253,
+  "odooName": "P00253",
+  "syncedAt": "2026-12-18T09:40:59.788Z",
+  "ok": true
+ },
+ "25405": {
+  "syncedAt": "2026-12-18T10:31:07.413Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25406": {
+  "syncedAt": "2026-12-18T10:31:07.074Z",
+  "ok": false,
+  "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
+ },
+ "25408": {
+  "syncedAt": "2026-12-18T10:31:06.691Z",
+  "ok": false,
+  "reason": "Ta'minotchi NOANIQ — \"''FIRSTGROUP'' MCHJ (№ 81/5470-O от 09.01.2023г) (Jokey, TESS)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"FIRSTGROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT XORIJIY KORXONA (25%, id 229)"
+ },
+ "25410": {
+  "odooId": 256,
+  "odooName": "P00256",
+  "syncedAt": "2026-12-18T10:10:47.504Z",
+  "ok": true
+ },
+ "25412": {
+  "odooId": 257,
+  "odooName": "P00257",
+  "syncedAt": "2026-12-18T10:25:46.719Z",
+  "ok": true
+ }
+}
