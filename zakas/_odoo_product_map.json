@@ -5943,5 +5943,60 @@
   "id": 144529,
   "name": "Cane Sugar Zolotoy Trostnik Unrefined 900g",
   "uom_id": 1
+ },
+ "4780056802266": {
+  "id": 131200,
+  "name": "Dungan pepper Uzkand in tomato juice 1l",
+  "uom_id": 1
+ },
+ "4780056801337": {
+  "id": 129311,
+  "name": "Pickled gherkins Uzkand 1l",
+  "uom_id": 1
+ },
+ "4780056800880": {
+  "id": 144149,
+  "name": "Uzkand jam 400g raspberry",
+  "uom_id": 1
+ },
+ "4780056801894": {
+  "id": 151512,
+  "name": "Uzkand lemon with ginger jam 400g",
+  "uom_id": 1
+ },
+ "4780056800965": {
+  "id": 126592,
+  "name": "Adjika Uzkand 340g",
+  "uom_id": 1
+ },
+ "4780056800903": {
+  "id": 96838,
+  "name": "Jam Uzkand Fig 400g",
+  "uom_id": 1
+ },
+ "4780056801115": {
+  "id": 142721,
+  "name": "Uzkand apricot jam 400g",
+  "uom_id": 1
+ },
+ "4780056801382,4780056801832": {
+  "id": 129110,
+  "name": "Pickled cucumbers Uzkand 1l",
+  "uom_id": 1
+ },
+ "4780056800897": {
+  "id": 143095,
+  "name": "Uzkand Jam 400g cherry",
+  "uom_id": 1
+ },
+ "4780056801399": {
+  "id": 150344,
+  "name": "Jam Uzkand 400g Lemon",
+  "uom_id": 1
+ },
+ "4780056801405": {
+  "id": 143252,
+  "name": "Uzkand Jam 400g apple",
+  "uom_id": 1
  }
 }
