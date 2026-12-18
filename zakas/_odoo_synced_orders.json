@@ -1074,7 +1074,7 @@
   "ok": true
  },
  "25362": {
-  "syncedAt": "2026-12-18T14:16:05.303Z",
+  "syncedAt": "2026-12-18T14:21:04.331Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"OOO Kids Plate Distribution\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"KID`S PLATE DISTRIBUTION\" MCHJ (33%, id 291)"
  },
@@ -1137,17 +1137,17 @@
   "ok": true
  },
  "25405": {
-  "syncedAt": "2026-12-18T14:16:04.902Z",
+  "syncedAt": "2026-12-18T14:21:03.900Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25406": {
-  "syncedAt": "2026-12-18T14:16:04.502Z",
+  "syncedAt": "2026-12-18T14:21:03.502Z",
   "ok": false,
   "reason": "Ta'minotchi Odoo'da topilmadi: \"CANDY MIX  MCHJ (Bolci Договор № 182 от 27.03.2025)\" — avval Odoo'da qo'lda yarating, keyingi tekshiruvda avtomatik qayta urinib ko'raman (yangi res.partner o'zim yaratmayman)."
  },
  "25408": {
-  "syncedAt": "2026-12-18T14:16:04.186Z",
+  "syncedAt": "2026-12-18T14:21:03.152Z",
   "ok": false,
   "reason": "Ta'minotchi NOANIQ — \"''FIRSTGROUP'' MCHJ (№ 81/5470-O от 09.01.2023г) (Jokey, TESS)\" bir nechta o'xshash nomzodga to'g'ri kelishi mumkin, odam qarori kerak: \"FIRSTGROUP\" MAS'ULIYATI CHEKLANGAN JAMIYAT XORIJIY KORXONA (25%, id 229)"
  },
