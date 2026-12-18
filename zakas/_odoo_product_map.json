@@ -6008,5 +6008,50 @@
   "id": 100125,
   "name": "Artificial honey 650g",
   "uom_id": 1
+ },
+ "4607971457787": {
+  "id": 145865,
+  "name": "Shower gel Synergetic Awakening Tea Rose 380ml",
+  "uom_id": 1
+ },
+ "4607971450917": {
+  "id": 113335,
+  "name": "Liquid Soap Synergetic Antibacterial Ginger 500ml",
+  "uom_id": 1
+ },
+ "4607971450979": {
+  "id": 112018,
+  "name": "Liquid soap Synergetic Mint 500ml",
+  "uom_id": 1
+ },
+ "4607971453123": {
+  "id": 113330,
+  "name": "Liquid Soap Synergetic Antibacterial 500ml",
+  "uom_id": 1
+ },
+ "4623722341310": {
+  "id": 112019,
+  "name": "Liquid soap Synergetic Aroma Hypoallergenic 500ml",
+  "uom_id": 1
+ },
+ "4623722258403": {
+  "id": 112020,
+  "name": "Liquid soap Synergetic Lavender 500ml",
+  "uom_id": 1
+ },
+ "4623722258427": {
+  "id": 144715,
+  "name": "Liquid soap Synergetic Fruit Mix Hypoallergenic 500ml",
+  "uom_id": 1
+ },
+ "4660286504690": {
+  "id": 97808,
+  "name": "Washing powder Sanraizu 350g",
+  "uom_id": 1
+ },
+ "4660304070091": {
+  "id": 97725,
+  "name": "Laundry capsules Smart Fox All in One 10pcs",
+  "uom_id": 1
  }
 }
