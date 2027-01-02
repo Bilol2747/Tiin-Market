@@ -1,0 +1,20 @@
+Stock Tahlili/
+api_token.txt
+turso_url.txt
+turso_token.txt
+api_raw_orders.json
+api_raw_products.json
+api_raw_orders.partial.json
+api_raw_products.partial.json
+__pycache__/
+node_modules/
+backend/tiin.db
+backend/tiin.db-shm
+backend/tiin.db-wal
+backend/pipeline_cache.pkl
+# 2026-12-28: odoo_sync.yml holat fayllari - main'ga emas, odoo-sync-state
+# tag'iga yoziladi (Vercel deploy limitini tejash uchun, odoo_sync.yml ichidagi
+# izohga qarang). Lokalda ham mavjud bo'lishi mumkin, git'ga kiritilmaydi.
+zakas/_odoo_synced_orders.json
+zakas/_odoo_supplier_map.json
+zakas/_odoo_product_map.json

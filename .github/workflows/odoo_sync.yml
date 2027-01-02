@@ -1,0 +1,115 @@
+name: Invan → Odoo zakas sinxronizatsiyasi
+
+# Invan'da Bilol Ziyodullaev nomidan ochilgan (va "New" emas, kamida "Open"
+# holatidagi) har bir ta'minotchi buyurtmasini Odoo (staging)ga ham ko'chiradi
+# — confirm (purchase) holatida, lekin kiruvchi hujjat (receipt/prixod)
+# tasdiqlanmasdan. Mantiq: zakas/odoo_watch.js + zakas/odoo_sync.js.
+#
+# Har 5 daqiqada ishga tushadi; buyurtma Invan'da yaratilganiga 10 daqiqadan
+# kam bo'lsa hali o'tkazib yuboriladi (tuzatish uchun vaqt qolsin degan
+# foydalanuvchi talabi, 2026-12-10) — keyingi ishga tushirishda qayta
+# tekshiriladi. Bitta buyurtma hech qachon ikki marta ko'chirilmaydi
+# (zakas/_odoo_synced_orders.json holat fayli orqali — bu fayl GIT'GA
+# YOZILADI, aks holda har runner'da holat yo'qolib, takror ko'chirish xavfi
+# tug'iladi). 2026-12-28: bu holat fayllari `main` BRANCH'GA EMAS,
+# `odoo-sync-state` TAG'iga yoziladi (live_data.yml'dagi bilan bir xil
+# usul) — sabab pastda "Holat faylini tag'ga yozish" qadamida.
+#
+# GitHub'ning o'z `schedule:` trigeri ATAYLAB ishlatilmagan — bu loyihada
+# allaqachon bir necha marta soat/soatlab kechikkani kuzatilgan
+# (meva_zakas.yml, project-zakas-continuous-control-2026-09.md). Shuning
+# o'rniga cron-job.org tashqi xizmati shu workflow'ning `workflow_dispatch`
+# API'sini har 5 daqiqada chaqiradi (xuddi "Zakas nazorati" job'idek).
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: odoo-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Repo'ni olish
+        uses: actions/checkout@v4
+
+      - name: Node o'rnatish
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: node_modules keshini tiklash
+        uses: actions/cache@v4
+        with:
+          path: node_modules
+          key: npm-exceljs-xlsx-v1
+
+      - name: Kutubxonalarni o'rnatish
+        run: npm install exceljs xlsx --no-save
+
+      - name: Invan token faylini tayyorlash
+        env:
+          INVAN_API_TOKEN: ${{ secrets.INVAN_API_TOKEN }}
+        run: printf '%s' "$INVAN_API_TOKEN" > api_token.txt
+
+      - name: Odoo API key faylini tayyorlash
+        env:
+          ODOO_STAGING_API_KEY: ${{ secrets.ODOO_STAGING_API_KEY }}
+        run: |
+          mkdir -p "$HOME/.tiin-secrets"
+          printf '%s' "$ODOO_STAGING_API_KEY" > "$HOME/.tiin-secrets/odoo_staging_api_key.txt"
+
+      # 2026-12-28: holat fayllari endi `main`da SAQLANMAYDI (yuqoridagi checkout
+      # ularni olib kelmaydi) - shuning uchun har ishga tushishda oldin
+      # `odoo-sync-state` tag'idan tiklanadi. Tag hali bo'lmasa (birinchi
+      # ishga tushirish/migratsiya) - fayllar yo'q holda, ya'ni bo'sh holatdan
+      # boshlanadi deb hisoblanadi (odoo_watch.js buni o'zi to'g'ri boshqaradi).
+      - name: Oldingi holatni tag'dan tiklash
+        run: |
+          mkdir -p zakas
+          if git fetch origin refs/tags/odoo-sync-state:refs/tags/odoo-sync-state 2>/dev/null; then
+            git show refs/tags/odoo-sync-state:zakas/_odoo_synced_orders.json > zakas/_odoo_synced_orders.json 2>/dev/null || true
+            git show refs/tags/odoo-sync-state:zakas/_odoo_supplier_map.json > zakas/_odoo_supplier_map.json 2>/dev/null || true
+            git show refs/tags/odoo-sync-state:zakas/_odoo_product_map.json > zakas/_odoo_product_map.json 2>/dev/null || true
+            echo "Holat odoo-sync-state tag'idan tiklandi."
+          else
+            echo "odoo-sync-state tag hali yo'q - bo'sh holatdan boshlanadi."
+          fi
+
+      - name: Kuzatuvchini ishga tushirish
+        run: node zakas/odoo_watch.js
+
+      - name: Holat faylini tag'ga yozish (Vercel bilan aloqasi yo'q)
+        # 2026-12-28: bu fayllar avval `main` BRANCH'GA commit+push qilinardi
+        # (xabarida [vercel skip] bilan). Lekin live_data.yml'dagi 2026-09-24
+        # kashfiyoti shuni ko'rsatdiki: BRANCH'ga har push - xabarida [vercel
+        # skip] bo'lsa ham - Vercelda "Canceled" deploy YOZUVI yaratadi, bu esa
+        # Hobby rejaning 100 deploy/kun limitiga baribir HISOBLANADI. Har 5
+        # daqiqada main'ga push (kuniga ~288 marta) shu limitni yolg'iz o'zi
+        # kundan-kunga tugatib, HAQIQIY sync.yml deploylarini blokladi (sayt
+        # ma'lumoti soatlab/kunlab eskirib qoldi - Issue #21, #25). TAG'ga
+        # push esa Vercelda UMUMAN yozuv yaratmaydi (sinalgan) - shuning uchun
+        # bu fayllar endi `main`dagi kabi emas, live-data-latest singari
+        # alohida `odoo-sync-state` TAG'iga (orphan commit, concurrency
+        # guruhi bitta ishga tushishni kafolatlagani uchun xavfsiz) yoziladi.
+        run: |
+          rm -rf /tmp/odoo-state-wt && mkdir -p /tmp/odoo-state-wt/zakas
+          cp zakas/_odoo_synced_orders.json zakas/_odoo_supplier_map.json zakas/_odoo_product_map.json /tmp/odoo-state-wt/zakas/
+          cd /tmp/odoo-state-wt
+          git init -q -b odoo-sync-state
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add zakas
+          git commit -q -m "Odoo sync holatini yangilash: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          for i in 1 2 3; do
+            if git push --force origin HEAD:refs/tags/odoo-sync-state; then
+              echo "Push muvaffaqiyatli (urinish $i)."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::3 urinishdan keyin ham tag push bo'lmadi." >&2
+          exit 1
